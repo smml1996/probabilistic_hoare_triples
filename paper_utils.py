@@ -4,6 +4,7 @@ from typing import Optional, List, Dict, Union, Set
 import os
 import pandas as pd
 import math
+import re
 
 pomdps_path = os.path.join("results", "pomdps.csv")
 
@@ -434,8 +435,79 @@ def tab_vs_naive(save_path: str) -> None:
     df.to_csv(save_path, index=False)
 
 
+def get_gaps_rows():
+    files = ["rocks_useful_gaps.csv", "cassandra_useful_gaps.csv"]
+    rows = ""
+
+    for (index, file) in enumerate(files):
+        f = open(os.path.join("results", file), "r")
+
+        current_line = []
+        for line in f.readlines()[1:]:
+            elements = line.split(",")
+            model = elements[0]
+            if index == 0:
+                # rock sampling
+                n, g, k = map(int, re.search(r"N(\d+)_G(\d+)_K(\d+)", model).groups())
+                model = "$\\RS_{" + f"{n}, {g}, {k}" + "}$"
+            else:
+                assert index == 1
+                if "POMDP" in model:
+                    temp = model.split(".POMDP_")
+                    assert len(temp) == 2
+                    model = "$\\RN_{\\textsc{"+temp[0]+"}, "+ temp[1] + "}$"
+                else:
+                    assert "iff" in model
+                    temp = model.split("_")[1:]
+                    temp = ", ".join(temp)
+                    model = "$\\IFF_{"+temp+"}$"
+            horizon = elements[1]
+            tot_time = elements[2]
+            if tot_time == "timeout":
+                tot_time = "{\\sc to}"
+            gaps = elements[3].split("/")
+            times = elements[4].split("/")
+            assert len(gaps) == len(times)
+
+            for (gap, time) in zip(gaps, times):
+                current_line.append(model)
+                current_line.append(horizon)
+                current_line.append(gap)
+                current_line.append(time)
+                current_line.append(tot_time)
+                current_line = "&".join(current_line)
+                rows += current_line + "\\\\"
+                rows += "\n"
+                current_line = []
+        f.close()
+
+    return rows
+
+def get_gaps_table():
+    output_path = os.path.join("results", "tex" , f"tab_gaps.tex")
+    tab_str = '''
+\\begin{table}[t]
+\\centering
+\\small
+\\caption{Meaningful tolerances $\\epsilon>0$ that improve running time.}
+\\label{tab:gaps_summary}
+\\begin{tabular}{lrrrr}
+\\toprule
+Model & $\\horizon$ & $\\epsilon$ & Time \\cite{bovymulti} (s) ($\\epsilon>0$) &Time \\cite{bovymulti} (s) ($\\epsilon=0$) \\\\
+\\midrule'''
+    tab_str += get_gaps_rows()
+    tab_str += '''
+\\bottomrule
+\\end{tabular}
+\\end{table}
+'''
+    with open(output_path, "w") as f:
+        f.write(tab_str)
+
+
 if __name__ == "__main__":
-    tab_vs_naive(os.path.join("results", "vs_naive.csv"))
+    get_gaps_table()
+    # tab_vs_naive(os.path.join("results", "vs_naive.csv"))
     # tab_abhsvi_vs_ours(os.path.join("results", "vs_rock_sampling.csv"), is_rs=True)
     # tab_abhsvi_vs_ours(os.path.join("results", "vs_cassandra.csv"), is_rs=False)
     #
