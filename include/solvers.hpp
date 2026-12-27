@@ -109,8 +109,7 @@ protected:
     unordered_map<int, int> embedding;
     virtual bool update_pareto_front(const shared_ptr<Strategy> &strategy, const shared_ptr<MWP> &mwp,  map<shared_ptr<MWP>, shared_ptr<Strategy>, MWPPtrComp>&scores);
     map<shared_ptr<MWP>, shared_ptr<Strategy>, MWPPtrComp> get_points(const shared_ptr<Multibelief> &multibelief, const int &horizon);
-    // pair<shared_ptr<MixedStrategy>, double> solve_lp_maximin(const int &n_initial_states, const map<shared_ptr<MWP>, shared_ptr<Strategy>, MWPPtrComp>& scores);
-
+    pair<shared_ptr<MixedStrategy>, double> solve_lp_maximin(const int &n_initial_states, const map<shared_ptr<MWP>, shared_ptr<Strategy>, MWPPtrComp>& scores);
     map<cpp_int, shared_ptr<Belief>> get_successor_beliefs(const shared_ptr<Belief> &belief, const shared_ptr<POMDPAction> &action);
     vector<shared_ptr<Multibelief>> get_multibelief_successors(const shared_ptr<Multibelief> &current, const shared_ptr<POMDPAction> &action);
     shared_ptr<MWP> get_mwp(const shared_ptr<Multibelief>&beliefs);
@@ -122,11 +121,11 @@ protected:
             int precision, const unordered_map<int, int> &embedding, const bool &use_pareto);
         pair<shared_ptr<Algorithm>, double> solve(const vector<shared_ptr<POMDPVertex>> &initial_states,
             const int &horizon);
-        pair<shared_ptr<Strategy>, double> solve_strategy(const vector<shared_ptr<POMDPVertex>> &initial_states,
+        pair<shared_ptr<MixedStrategy>, double> solve_strategy(const vector<shared_ptr<POMDPVertex>> &initial_states,
             const int &horizon);
         pair<shared_ptr<Algorithm>, double> solve_beliefs(const vector<shared_ptr<Belief>> &initial_beliefs,
             const int &horizon);
-        pair<shared_ptr<Strategy>, double> solve_strategy_beliefs(const vector<shared_ptr<Belief>> &initial_beliefs,
+        pair<shared_ptr<MixedStrategy>, double> solve_strategy_beliefs(const vector<shared_ptr<Belief>> &initial_beliefs,
             const int &horizon);
 };
 

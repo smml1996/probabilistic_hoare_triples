@@ -12,6 +12,7 @@
 #include "src/experiments/ghz.cpp"
 #include "src/experiments/reset.cpp"
 #include "src/experiments/bellstate_reach.cpp"
+#include "src/experiments/discrimination.cpp"
 #include "src/experiments/phase_reach.cpp"
 
 
@@ -60,10 +61,11 @@ int main(int argc, char* argv[]) {
     if (experiment == "setup") {
         vector<shared_ptr<Experiment>> all_experiments{
             static_pointer_cast<Experiment>(make_shared<IPMA2>(IPMA2("ipma2", hw_list))),
-            static_pointer_cast<Experiment>(make_shared<CXH>(CXH("cxh", hw_list))),
+            // static_pointer_cast<Experiment>(make_shared<CXH>(CXH("cxh", hw_list))),
             static_pointer_cast<Experiment>(make_shared<ResetProblem>(ResetProblem("reset", hw_list))),
-            static_pointer_cast<Experiment>(make_shared<GHZStatePrep>(GHZStatePrep("ghz", hw_list))),
+            // static_pointer_cast<Experiment>(make_shared<GHZStatePrep>(GHZStatePrep("ghz", hw_list))),
             static_pointer_cast<Experiment>(make_shared<PhaseReach>(PhaseReach("lphase", hw_list))),
+            static_pointer_cast<Experiment>(make_shared<ZPDiscr>(ZPDiscr("zpdiscr", hw_list)))
         };
         for (auto e : all_experiments) {
             e->generate_script();
@@ -74,6 +76,10 @@ int main(int argc, char* argv[]) {
     } else if (experiment == "cxh") {
         CXH bitflip_cxh = CXH(custom_name, hw_list);
         bitflip_cxh.run();
+    }
+    else if (experiment == "discr") {
+        ZPDiscr zp_discr = ZPDiscr(custom_name, hw_list);
+        zp_discr.run();
     }
     else if (experiment == "reset") {
         ResetProblem reset_problem = ResetProblem(custom_name, hw_list);

@@ -6,10 +6,9 @@
     "basis_gates": [
         "X",
         "CNOT",
-        "RESET",
         "SX",
-        "RZ",
-        "MEAS"
+        "MEAS",
+        "RZ"
     ],
     "instructions": [
         {
@@ -205,378 +204,378 @@
             "type": "instruction",
             "target": 0,
             "control": -1,
-            "op": "X",
+            "op": "I",
             "params": []
         },
         {
             "type": "instruction",
             "target": 1,
             "control": -1,
-            "op": "X",
+            "op": "I",
             "params": []
         },
         {
             "type": "instruction",
             "target": 2,
             "control": -1,
-            "op": "X",
+            "op": "I",
             "params": []
         },
         {
             "type": "instruction",
             "target": 3,
             "control": -1,
-            "op": "X",
+            "op": "I",
             "params": []
         },
         {
             "type": "instruction",
             "target": 4,
             "control": -1,
-            "op": "X",
+            "op": "I",
             "params": []
         },
         {
             "type": "instruction",
             "target": 5,
             "control": -1,
-            "op": "X",
+            "op": "I",
             "params": []
         },
         {
             "type": "instruction",
             "target": 6,
             "control": -1,
-            "op": "X",
+            "op": "I",
             "params": []
         },
         {
             "type": "instruction",
             "target": 7,
             "control": -1,
-            "op": "X",
+            "op": "I",
             "params": []
         },
         {
             "type": "instruction",
             "target": 8,
             "control": -1,
-            "op": "X",
+            "op": "I",
             "params": []
         },
         {
             "type": "instruction",
             "target": 9,
             "control": -1,
-            "op": "X",
+            "op": "I",
             "params": []
         },
         {
             "type": "instruction",
             "target": 10,
             "control": -1,
-            "op": "X",
+            "op": "I",
             "params": []
         },
         {
             "type": "instruction",
             "target": 11,
             "control": -1,
-            "op": "X",
+            "op": "I",
             "params": []
         },
         {
             "type": "instruction",
             "target": 12,
             "control": -1,
-            "op": "X",
+            "op": "I",
             "params": []
         },
         {
             "type": "instruction",
             "target": 13,
             "control": -1,
-            "op": "X",
+            "op": "I",
             "params": []
         },
         {
             "type": "instruction",
             "target": 14,
             "control": -1,
-            "op": "X",
+            "op": "I",
             "params": []
         },
         {
             "type": "instruction",
             "target": 15,
             "control": -1,
-            "op": "X",
+            "op": "I",
             "params": []
         },
         {
             "type": "instruction",
             "target": 16,
             "control": -1,
-            "op": "X",
+            "op": "I",
             "params": []
         },
         {
             "type": "instruction",
             "target": 17,
             "control": -1,
-            "op": "X",
+            "op": "I",
             "params": []
         },
         {
             "type": "instruction",
             "target": 18,
             "control": -1,
-            "op": "X",
+            "op": "I",
             "params": []
         },
         {
             "type": "instruction",
             "target": 19,
             "control": -1,
-            "op": "X",
+            "op": "I",
             "params": []
         },
         {
             "type": "instruction",
             "target": 20,
             "control": -1,
-            "op": "X",
+            "op": "I",
             "params": []
         },
         {
             "type": "instruction",
             "target": 21,
             "control": -1,
-            "op": "X",
+            "op": "I",
             "params": []
         },
         {
             "type": "instruction",
             "target": 22,
             "control": -1,
-            "op": "X",
+            "op": "I",
             "params": []
         },
         {
             "type": "instruction",
             "target": 23,
             "control": -1,
-            "op": "X",
+            "op": "I",
             "params": []
         },
         {
             "type": "instruction",
             "target": 24,
             "control": -1,
-            "op": "X",
+            "op": "I",
             "params": []
         },
         {
             "type": "instruction",
             "target": 25,
             "control": -1,
-            "op": "X",
+            "op": "I",
             "params": []
         },
         {
             "type": "instruction",
             "target": 26,
             "control": -1,
-            "op": "X",
+            "op": "I",
             "params": []
         },
         {
             "type": "instruction",
             "target": 0,
             "control": -1,
-            "op": "I",
+            "op": "X",
             "params": []
         },
         {
             "type": "instruction",
             "target": 1,
             "control": -1,
-            "op": "I",
+            "op": "X",
             "params": []
         },
         {
             "type": "instruction",
             "target": 2,
             "control": -1,
-            "op": "I",
+            "op": "X",
             "params": []
         },
         {
             "type": "instruction",
             "target": 3,
             "control": -1,
-            "op": "I",
+            "op": "X",
             "params": []
         },
         {
             "type": "instruction",
             "target": 4,
             "control": -1,
-            "op": "I",
+            "op": "X",
             "params": []
         },
         {
             "type": "instruction",
             "target": 5,
             "control": -1,
-            "op": "I",
+            "op": "X",
             "params": []
         },
         {
             "type": "instruction",
             "target": 6,
             "control": -1,
-            "op": "I",
+            "op": "X",
             "params": []
         },
         {
             "type": "instruction",
             "target": 7,
             "control": -1,
-            "op": "I",
+            "op": "X",
             "params": []
         },
         {
             "type": "instruction",
             "target": 8,
             "control": -1,
-            "op": "I",
+            "op": "X",
             "params": []
         },
         {
             "type": "instruction",
             "target": 9,
             "control": -1,
-            "op": "I",
+            "op": "X",
             "params": []
         },
         {
             "type": "instruction",
             "target": 10,
             "control": -1,
-            "op": "I",
+            "op": "X",
             "params": []
         },
         {
             "type": "instruction",
             "target": 11,
             "control": -1,
-            "op": "I",
+            "op": "X",
             "params": []
         },
         {
             "type": "instruction",
             "target": 12,
             "control": -1,
-            "op": "I",
+            "op": "X",
             "params": []
         },
         {
             "type": "instruction",
             "target": 13,
             "control": -1,
-            "op": "I",
+            "op": "X",
             "params": []
         },
         {
             "type": "instruction",
             "target": 14,
             "control": -1,
-            "op": "I",
+            "op": "X",
             "params": []
         },
         {
             "type": "instruction",
             "target": 15,
             "control": -1,
-            "op": "I",
+            "op": "X",
             "params": []
         },
         {
             "type": "instruction",
             "target": 16,
             "control": -1,
-            "op": "I",
+            "op": "X",
             "params": []
         },
         {
             "type": "instruction",
             "target": 17,
             "control": -1,
-            "op": "I",
+            "op": "X",
             "params": []
         },
         {
             "type": "instruction",
             "target": 18,
             "control": -1,
-            "op": "I",
+            "op": "X",
             "params": []
         },
         {
             "type": "instruction",
             "target": 19,
             "control": -1,
-            "op": "I",
+            "op": "X",
             "params": []
         },
         {
             "type": "instruction",
             "target": 20,
             "control": -1,
-            "op": "I",
+            "op": "X",
             "params": []
         },
         {
             "type": "instruction",
             "target": 21,
             "control": -1,
-            "op": "I",
+            "op": "X",
             "params": []
         },
         {
             "type": "instruction",
             "target": 22,
             "control": -1,
-            "op": "I",
+            "op": "X",
             "params": []
         },
         {
             "type": "instruction",
             "target": 23,
             "control": -1,
-            "op": "I",
+            "op": "X",
             "params": []
         },
         {
             "type": "instruction",
             "target": 24,
             "control": -1,
-            "op": "I",
+            "op": "X",
             "params": []
         },
         {
             "type": "instruction",
             "target": 25,
             "control": -1,
-            "op": "I",
+            "op": "X",
             "params": []
         },
         {
             "type": "instruction",
             "target": 26,
             "control": -1,
-            "op": "I",
+            "op": "X",
             "params": []
         },
         {
@@ -1164,21 +1163,7 @@
             "type": "instruction",
             "target": 0,
             "control": -1,
-            "op": "RESET",
-            "params": []
-        },
-        {
-            "type": "instruction",
-            "target": 0,
-            "control": -1,
             "op": "RZ",
-            "params": []
-        },
-        {
-            "type": "instruction",
-            "target": 1,
-            "control": -1,
-            "op": "RESET",
             "params": []
         },
         {
@@ -1192,21 +1177,7 @@
             "type": "instruction",
             "target": 2,
             "control": -1,
-            "op": "RESET",
-            "params": []
-        },
-        {
-            "type": "instruction",
-            "target": 2,
-            "control": -1,
             "op": "RZ",
-            "params": []
-        },
-        {
-            "type": "instruction",
-            "target": 3,
-            "control": -1,
-            "op": "RESET",
             "params": []
         },
         {
@@ -1220,21 +1191,7 @@
             "type": "instruction",
             "target": 4,
             "control": -1,
-            "op": "RESET",
-            "params": []
-        },
-        {
-            "type": "instruction",
-            "target": 4,
-            "control": -1,
             "op": "RZ",
-            "params": []
-        },
-        {
-            "type": "instruction",
-            "target": 5,
-            "control": -1,
-            "op": "RESET",
             "params": []
         },
         {
@@ -1248,21 +1205,7 @@
             "type": "instruction",
             "target": 6,
             "control": -1,
-            "op": "RESET",
-            "params": []
-        },
-        {
-            "type": "instruction",
-            "target": 6,
-            "control": -1,
             "op": "RZ",
-            "params": []
-        },
-        {
-            "type": "instruction",
-            "target": 7,
-            "control": -1,
-            "op": "RESET",
             "params": []
         },
         {
@@ -1276,21 +1219,7 @@
             "type": "instruction",
             "target": 8,
             "control": -1,
-            "op": "RESET",
-            "params": []
-        },
-        {
-            "type": "instruction",
-            "target": 8,
-            "control": -1,
             "op": "RZ",
-            "params": []
-        },
-        {
-            "type": "instruction",
-            "target": 9,
-            "control": -1,
-            "op": "RESET",
             "params": []
         },
         {
@@ -1304,21 +1233,7 @@
             "type": "instruction",
             "target": 10,
             "control": -1,
-            "op": "RESET",
-            "params": []
-        },
-        {
-            "type": "instruction",
-            "target": 10,
-            "control": -1,
             "op": "RZ",
-            "params": []
-        },
-        {
-            "type": "instruction",
-            "target": 11,
-            "control": -1,
-            "op": "RESET",
             "params": []
         },
         {
@@ -1332,21 +1247,7 @@
             "type": "instruction",
             "target": 12,
             "control": -1,
-            "op": "RESET",
-            "params": []
-        },
-        {
-            "type": "instruction",
-            "target": 12,
-            "control": -1,
             "op": "RZ",
-            "params": []
-        },
-        {
-            "type": "instruction",
-            "target": 13,
-            "control": -1,
-            "op": "RESET",
             "params": []
         },
         {
@@ -1360,21 +1261,7 @@
             "type": "instruction",
             "target": 14,
             "control": -1,
-            "op": "RESET",
-            "params": []
-        },
-        {
-            "type": "instruction",
-            "target": 14,
-            "control": -1,
             "op": "RZ",
-            "params": []
-        },
-        {
-            "type": "instruction",
-            "target": 15,
-            "control": -1,
-            "op": "RESET",
             "params": []
         },
         {
@@ -1388,21 +1275,7 @@
             "type": "instruction",
             "target": 16,
             "control": -1,
-            "op": "RESET",
-            "params": []
-        },
-        {
-            "type": "instruction",
-            "target": 16,
-            "control": -1,
             "op": "RZ",
-            "params": []
-        },
-        {
-            "type": "instruction",
-            "target": 17,
-            "control": -1,
-            "op": "RESET",
             "params": []
         },
         {
@@ -1416,21 +1289,7 @@
             "type": "instruction",
             "target": 18,
             "control": -1,
-            "op": "RESET",
-            "params": []
-        },
-        {
-            "type": "instruction",
-            "target": 18,
-            "control": -1,
             "op": "RZ",
-            "params": []
-        },
-        {
-            "type": "instruction",
-            "target": 19,
-            "control": -1,
-            "op": "RESET",
             "params": []
         },
         {
@@ -1444,21 +1303,7 @@
             "type": "instruction",
             "target": 20,
             "control": -1,
-            "op": "RESET",
-            "params": []
-        },
-        {
-            "type": "instruction",
-            "target": 20,
-            "control": -1,
             "op": "RZ",
-            "params": []
-        },
-        {
-            "type": "instruction",
-            "target": 21,
-            "control": -1,
-            "op": "RESET",
             "params": []
         },
         {
@@ -1472,21 +1317,7 @@
             "type": "instruction",
             "target": 22,
             "control": -1,
-            "op": "RESET",
-            "params": []
-        },
-        {
-            "type": "instruction",
-            "target": 22,
-            "control": -1,
             "op": "RZ",
-            "params": []
-        },
-        {
-            "type": "instruction",
-            "target": 23,
-            "control": -1,
-            "op": "RESET",
             "params": []
         },
         {
@@ -1500,13 +1331,6 @@
             "type": "instruction",
             "target": 24,
             "control": -1,
-            "op": "RESET",
-            "params": []
-        },
-        {
-            "type": "instruction",
-            "target": 24,
-            "control": -1,
             "op": "RZ",
             "params": []
         },
@@ -1514,21 +1338,7 @@
             "type": "instruction",
             "target": 25,
             "control": -1,
-            "op": "RESET",
-            "params": []
-        },
-        {
-            "type": "instruction",
-            "target": 25,
-            "control": -1,
             "op": "RZ",
-            "params": []
-        },
-        {
-            "type": "instruction",
-            "target": 26,
-            "control": -1,
-            "op": "RESET",
             "params": []
         },
         {
@@ -21094,55 +20904,7 @@
                 [
                     {
                         "type": "instruction",
-                        "target": 0,
-                        "control": -1,
-                        "op": "I",
-                        "params": []
-                    }
-                ]
-            ]
-        },
-        {
-            "probabilities": [
-                1.0
-            ],
-            "errors": [
-                [
-                    {
-                        "type": "instruction",
                         "target": 1,
-                        "control": -1,
-                        "op": "I",
-                        "params": []
-                    }
-                ]
-            ]
-        },
-        {
-            "probabilities": [
-                1.0
-            ],
-            "errors": [
-                [
-                    {
-                        "type": "instruction",
-                        "target": 1,
-                        "control": -1,
-                        "op": "I",
-                        "params": []
-                    }
-                ]
-            ]
-        },
-        {
-            "probabilities": [
-                1.0
-            ],
-            "errors": [
-                [
-                    {
-                        "type": "instruction",
-                        "target": 2,
                         "control": -1,
                         "op": "I",
                         "params": []
@@ -21190,55 +20952,7 @@
                 [
                     {
                         "type": "instruction",
-                        "target": 3,
-                        "control": -1,
-                        "op": "I",
-                        "params": []
-                    }
-                ]
-            ]
-        },
-        {
-            "probabilities": [
-                1.0
-            ],
-            "errors": [
-                [
-                    {
-                        "type": "instruction",
                         "target": 4,
-                        "control": -1,
-                        "op": "I",
-                        "params": []
-                    }
-                ]
-            ]
-        },
-        {
-            "probabilities": [
-                1.0
-            ],
-            "errors": [
-                [
-                    {
-                        "type": "instruction",
-                        "target": 4,
-                        "control": -1,
-                        "op": "I",
-                        "params": []
-                    }
-                ]
-            ]
-        },
-        {
-            "probabilities": [
-                1.0
-            ],
-            "errors": [
-                [
-                    {
-                        "type": "instruction",
-                        "target": 5,
                         "control": -1,
                         "op": "I",
                         "params": []
@@ -21286,55 +21000,7 @@
                 [
                     {
                         "type": "instruction",
-                        "target": 6,
-                        "control": -1,
-                        "op": "I",
-                        "params": []
-                    }
-                ]
-            ]
-        },
-        {
-            "probabilities": [
-                1.0
-            ],
-            "errors": [
-                [
-                    {
-                        "type": "instruction",
                         "target": 7,
-                        "control": -1,
-                        "op": "I",
-                        "params": []
-                    }
-                ]
-            ]
-        },
-        {
-            "probabilities": [
-                1.0
-            ],
-            "errors": [
-                [
-                    {
-                        "type": "instruction",
-                        "target": 7,
-                        "control": -1,
-                        "op": "I",
-                        "params": []
-                    }
-                ]
-            ]
-        },
-        {
-            "probabilities": [
-                1.0
-            ],
-            "errors": [
-                [
-                    {
-                        "type": "instruction",
-                        "target": 8,
                         "control": -1,
                         "op": "I",
                         "params": []
@@ -21382,55 +21048,7 @@
                 [
                     {
                         "type": "instruction",
-                        "target": 9,
-                        "control": -1,
-                        "op": "I",
-                        "params": []
-                    }
-                ]
-            ]
-        },
-        {
-            "probabilities": [
-                1.0
-            ],
-            "errors": [
-                [
-                    {
-                        "type": "instruction",
                         "target": 10,
-                        "control": -1,
-                        "op": "I",
-                        "params": []
-                    }
-                ]
-            ]
-        },
-        {
-            "probabilities": [
-                1.0
-            ],
-            "errors": [
-                [
-                    {
-                        "type": "instruction",
-                        "target": 10,
-                        "control": -1,
-                        "op": "I",
-                        "params": []
-                    }
-                ]
-            ]
-        },
-        {
-            "probabilities": [
-                1.0
-            ],
-            "errors": [
-                [
-                    {
-                        "type": "instruction",
-                        "target": 11,
                         "control": -1,
                         "op": "I",
                         "params": []
@@ -21478,55 +21096,7 @@
                 [
                     {
                         "type": "instruction",
-                        "target": 12,
-                        "control": -1,
-                        "op": "I",
-                        "params": []
-                    }
-                ]
-            ]
-        },
-        {
-            "probabilities": [
-                1.0
-            ],
-            "errors": [
-                [
-                    {
-                        "type": "instruction",
                         "target": 13,
-                        "control": -1,
-                        "op": "I",
-                        "params": []
-                    }
-                ]
-            ]
-        },
-        {
-            "probabilities": [
-                1.0
-            ],
-            "errors": [
-                [
-                    {
-                        "type": "instruction",
-                        "target": 13,
-                        "control": -1,
-                        "op": "I",
-                        "params": []
-                    }
-                ]
-            ]
-        },
-        {
-            "probabilities": [
-                1.0
-            ],
-            "errors": [
-                [
-                    {
-                        "type": "instruction",
-                        "target": 14,
                         "control": -1,
                         "op": "I",
                         "params": []
@@ -21574,55 +21144,7 @@
                 [
                     {
                         "type": "instruction",
-                        "target": 15,
-                        "control": -1,
-                        "op": "I",
-                        "params": []
-                    }
-                ]
-            ]
-        },
-        {
-            "probabilities": [
-                1.0
-            ],
-            "errors": [
-                [
-                    {
-                        "type": "instruction",
                         "target": 16,
-                        "control": -1,
-                        "op": "I",
-                        "params": []
-                    }
-                ]
-            ]
-        },
-        {
-            "probabilities": [
-                1.0
-            ],
-            "errors": [
-                [
-                    {
-                        "type": "instruction",
-                        "target": 16,
-                        "control": -1,
-                        "op": "I",
-                        "params": []
-                    }
-                ]
-            ]
-        },
-        {
-            "probabilities": [
-                1.0
-            ],
-            "errors": [
-                [
-                    {
-                        "type": "instruction",
-                        "target": 17,
                         "control": -1,
                         "op": "I",
                         "params": []
@@ -21670,55 +21192,7 @@
                 [
                     {
                         "type": "instruction",
-                        "target": 18,
-                        "control": -1,
-                        "op": "I",
-                        "params": []
-                    }
-                ]
-            ]
-        },
-        {
-            "probabilities": [
-                1.0
-            ],
-            "errors": [
-                [
-                    {
-                        "type": "instruction",
                         "target": 19,
-                        "control": -1,
-                        "op": "I",
-                        "params": []
-                    }
-                ]
-            ]
-        },
-        {
-            "probabilities": [
-                1.0
-            ],
-            "errors": [
-                [
-                    {
-                        "type": "instruction",
-                        "target": 19,
-                        "control": -1,
-                        "op": "I",
-                        "params": []
-                    }
-                ]
-            ]
-        },
-        {
-            "probabilities": [
-                1.0
-            ],
-            "errors": [
-                [
-                    {
-                        "type": "instruction",
-                        "target": 20,
                         "control": -1,
                         "op": "I",
                         "params": []
@@ -21766,55 +21240,7 @@
                 [
                     {
                         "type": "instruction",
-                        "target": 21,
-                        "control": -1,
-                        "op": "I",
-                        "params": []
-                    }
-                ]
-            ]
-        },
-        {
-            "probabilities": [
-                1.0
-            ],
-            "errors": [
-                [
-                    {
-                        "type": "instruction",
                         "target": 22,
-                        "control": -1,
-                        "op": "I",
-                        "params": []
-                    }
-                ]
-            ]
-        },
-        {
-            "probabilities": [
-                1.0
-            ],
-            "errors": [
-                [
-                    {
-                        "type": "instruction",
-                        "target": 22,
-                        "control": -1,
-                        "op": "I",
-                        "params": []
-                    }
-                ]
-            ]
-        },
-        {
-            "probabilities": [
-                1.0
-            ],
-            "errors": [
-                [
-                    {
-                        "type": "instruction",
-                        "target": 23,
                         "control": -1,
                         "op": "I",
                         "params": []
@@ -21862,55 +21288,7 @@
                 [
                     {
                         "type": "instruction",
-                        "target": 24,
-                        "control": -1,
-                        "op": "I",
-                        "params": []
-                    }
-                ]
-            ]
-        },
-        {
-            "probabilities": [
-                1.0
-            ],
-            "errors": [
-                [
-                    {
-                        "type": "instruction",
                         "target": 25,
-                        "control": -1,
-                        "op": "I",
-                        "params": []
-                    }
-                ]
-            ]
-        },
-        {
-            "probabilities": [
-                1.0
-            ],
-            "errors": [
-                [
-                    {
-                        "type": "instruction",
-                        "target": 25,
-                        "control": -1,
-                        "op": "I",
-                        "params": []
-                    }
-                ]
-            ]
-        },
-        {
-            "probabilities": [
-                1.0
-            ],
-            "errors": [
-                [
-                    {
-                        "type": "instruction",
-                        "target": 26,
                         "control": -1,
                         "op": "I",
                         "params": []
@@ -22100,59 +21478,32 @@
         910.2222222222222,
         910.2222222222222,
         910.2222222222222,
-        1130.6666666666665,
         0,
-        1130.6666666666665,
         0,
-        1130.6666666666665,
         0,
-        1130.6666666666665,
         0,
-        1130.6666666666665,
         0,
-        1116.4444444444443,
         0,
-        1130.6666666666665,
         0,
-        1130.6666666666665,
         0,
-        1116.4444444444443,
         0,
-        1116.4444444444443,
         0,
-        1130.6666666666665,
         0,
-        945.7777777777777,
         0,
-        1123.5555555555554,
         0,
-        1212.4444444444443,
         0,
-        1130.6666666666665,
         0,
-        1130.6666666666665,
         0,
-        1386.6666666666665,
         0,
-        1130.6666666666665,
         0,
-        1130.6666666666665,
         0,
-        1258.6666666666665,
         0,
-        1130.6666666666665,
         0,
-        1116.4444444444443,
         0,
-        1130.6666666666665,
         0,
-        1116.4444444444443,
         0,
-        1130.6666666666665,
         0,
-        1130.6666666666665,
         0,
-        1116.4444444444443,
         0
     ]
 }

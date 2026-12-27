@@ -102,7 +102,7 @@ class HardwareSpec(Enum):
     KOLKATA = "fake_kolkata"
     PRAGUE = "fake_prague"
     ALMADEN = "fake_almaden"
-    ARMONK = "fake_armonk"
+    # ARMONK = "fake_armonk"
     ATHENS = "fake_athens"
     AUCKLAND = "fake_auckland"
     BELEM = "fake_belem"
@@ -189,8 +189,8 @@ def get_backend(hardware_spec: HardwareSpec):
         backend = FakePrague()
     elif backend_ == HardwareSpec.ALMADEN:
         backend = FakeAlmadenV2()
-    elif backend_ == HardwareSpec.ARMONK:
-        backend = FakeArmonkV2()
+    # elif backend_ == HardwareSpec.ARMONK:
+    #     backend = FakeArmonkV2()
     elif backend_ == HardwareSpec.ATHENS:
         backend = FakeAthensV2()
     elif backend_ == HardwareSpec.AUCKLAND:
@@ -270,20 +270,20 @@ def is_multiqubit_gate(op: Op):
     return False
 
 class BasisGates(Enum):
-    TYPE2 = set([Op.CNOT, Op.MEAS, Op.RESET, Op.RZ, Op.SX, Op.X])
-    TYPE4 = set([Op.CZ, Op.MEAS, Op.RESET, Op.RZ, Op.SX, Op.X])
-    TYPE8 = set([Op.U1, Op.RESET, Op.U3, Op.MEAS, Op.U2, Op.CNOT])
-    TYPE9 = set([Op.RESET, Op.MEAS, Op.RZ, Op.SX, Op.X])
+    TYPE2 = set([Op.CNOT, Op.MEAS, Op.RZ, Op.SX, Op.X])
+    TYPE4 = set([Op.CZ, Op.MEAS, Op.RZ, Op.SX, Op.X])
+    TYPE8 = set([Op.U1, Op.U3, Op.MEAS, Op.U2, Op.CNOT])
+    TYPE9 = set([ Op.MEAS, Op.RZ, Op.SX, Op.X])
     
     # basis sets with ECR
-    TYPE10 = set([Op.RZ, Op.MEAS, Op.RESET, Op.SX, Op.ECR, Op.X])
-    TYPE11 = set([Op.RZ, Op.MEAS, Op.RESET, Op.SX, Op.ECR, Op.X, Op.CNOT])
+    TYPE10 = set([Op.RZ, Op.MEAS, Op.SX, Op.ECR, Op.X])
+    TYPE11 = set([Op.RZ, Op.MEAS, Op.SX, Op.ECR, Op.X, Op.CNOT])
     
 def get_basis_gate_type(basis_gates: List[Op]):
     filtered_basis_gates: Set[Op] = set()
     
     for basis_gate in basis_gates:
-        if not (basis_gate in [Op.FOR_LOOP, Op.IF_ELSE, Op.SWITCH_CASE, Op.DELAY, Op.I]):
+        if not (basis_gate in [Op.FOR_LOOP, Op.IF_ELSE, Op.SWITCH_CASE, Op.DELAY, Op.I, Op.RESET]):
             filtered_basis_gates.add(basis_gate) # pyright: ignore
 
     for b in BasisGates:
@@ -930,5 +930,5 @@ if __name__ == "__main__":
     Precision.update_threshold()
     for hardware_spec in HardwareSpec:
         print(f"dumping {hardware_spec.value}")
-        dump_hardware_spec(hardware_spec, True)
+        # dump_hardware_spec(hardware_spec, True)
         dump_hardware_spec(hardware_spec, False)

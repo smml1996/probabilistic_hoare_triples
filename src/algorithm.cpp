@@ -127,7 +127,7 @@ string to_string(const shared_ptr<Algorithm> &algorithm, const string &tabs) {
         }
 
         result += to_string(algorithm->children.at(0), tabs + "\t");
-        result += "\n } ⊕_" + to_string(condition_prob) + " {\n";
+        result += "\n } $\\oplus_" + to_string(condition_prob) + "$ {\n";
         result += to_string(temp_algorithm, tabs + "\t");
         result += tabs + "}\n";
     } else {

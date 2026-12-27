@@ -23,7 +23,7 @@ protected:
 
 
     void set_methods() override {
-        this->method_types.insert(MethodType::SingleDistBellman);
+        // this->method_types.insert(MethodType::SingleDistBellman);
         this->method_types.insert(MethodType::Convex);
         // this->method_types.insert( MethodType::Naive);
     }
@@ -118,6 +118,14 @@ public:
         auto action_mappings = this->get_actions_dictionary(hardware_spec, 1);
         shared_ptr<Algorithm> on1 = make_shared<Algorithm>(action_mappings["X0"], 0, this->precision, 1);
         shared_ptr<Algorithm> on0 = make_shared<Algorithm>(make_shared<POMDPAction>(HALT_ACTION), 0, this->precision, 1);
+        if (horizon == 1) {
+            auto new_head = make_shared<Algorithm>(make_shared<POMDPAction>(random_branch), 0, this->precision, 0); // we are not going to use precision
+            new_head->children.push_back(normalize_algorithm(on1));
+            new_head->children.push_back(normalize_algorithm(make_shared<Algorithm>(action_mappings["P0"], 0, this->precision, 1)));
+            new_head->children_probs.insert({0, 0.5});
+            new_head->children_probs.insert({1, 0.5});
+            return new_head;
+        }
         return normalize_algorithm(
             this->build_meas_sequence(horizon - 1, 0, action_mappings["P0"], make_shared<ClassicalState>(), on0, on1));
     }

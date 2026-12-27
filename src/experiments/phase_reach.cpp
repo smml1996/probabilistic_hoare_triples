@@ -54,7 +54,7 @@ protected:
 
     void set_methods() override {
         this->method_types.clear();
-        this->method_types.insert(MethodType::SingleDistBellman);
+        // this->method_types.insert(MethodType::SingleDistBellman);
         this->method_types.insert(MethodType::Convex);
     }
 
@@ -200,7 +200,15 @@ public:
         shared_ptr<Algorithm> on0 = make_shared<Algorithm>(action_mappings["Z0"], 0, this->precision, 1);
 
         if (horizon <= 2) {
-            return normalize_algorithm(on0);
+            shared_ptr<Algorithm> on1 = make_shared<Algorithm>(action_mappings["Z0"], 0, this->precision, 1);
+            on1->children.push_back(make_shared<Algorithm>(action_mappings["X0"], 2, this->precision, 1));
+
+            auto new_head = make_shared<Algorithm>(make_shared<POMDPAction>(random_branch), 0, this->precision, 0); // we are not going to use precision
+            new_head->children.push_back(normalize_algorithm(on0));
+            new_head->children.push_back(normalize_algorithm(on1));
+            new_head->children_probs.insert({0, 0.5});
+            new_head->children_probs.insert({1, 0.5});
+            return new_head;
         }
 
         int tot_meas = horizon - 2;
