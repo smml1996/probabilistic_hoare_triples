@@ -65,7 +65,7 @@ int main(int argc, char* argv[]) {
             static_pointer_cast<Experiment>(make_shared<ResetProblem>(ResetProblem("reset", hw_list))),
             // static_pointer_cast<Experiment>(make_shared<GHZStatePrep>(GHZStatePrep("ghz", hw_list))),
             static_pointer_cast<Experiment>(make_shared<PhaseReach>(PhaseReach("lphase", hw_list))),
-            static_pointer_cast<Experiment>(make_shared<ZPDiscr>(ZPDiscr("zpdiscr", hw_list)))
+            static_pointer_cast<Experiment>(make_shared<ZPDiscr>(ZPDiscr("discr", hw_list)))
         };
         for (auto e : all_experiments) {
             e->generate_script();
