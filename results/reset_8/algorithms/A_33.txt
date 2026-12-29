@@ -1,50 +1,4 @@
-x0 := measure(q0); 
-if c = 0:
-	x0 := measure(q0); 
-	if c = 0:
-		x0 := measure(q0); 
-		if c = 0:
-			HALT
-		if c = 1:
-			x0 := measure(q0); 
-			if c = 0:
-				HALT
-			if c = 1:
-				X([q0]); 
-				x0 := measure(q0); 
-				if c = 0:
-					HALT
-				if c = 1:
-					X([q0]); 
-					HALT
-	if c = 1:
-		x0 := measure(q0); 
-		if c = 0:
-			x0 := measure(q0); 
-			if c = 0:
-				HALT
-			if c = 1:
-				X([q0]); 
-				x0 := measure(q0); 
-				if c = 0:
-					HALT
-				if c = 1:
-					X([q0]); 
-					HALT
-		if c = 1:
-			X([q0]); 
-			x0 := measure(q0); 
-			if c = 0:
-				HALT
-			if c = 1:
-				x0 := measure(q0); 
-				if c = 0:
-					HALT
-				if c = 1:
-					X([q0]); 
-					HALT
-if c = 1:
-	X([q0]); 
+{
 	x0 := measure(q0); 
 	if c = 0:
 		x0 := measure(q0); 
@@ -62,6 +16,21 @@ if c = 1:
 					X([q0]); 
 					HALT
 	if c = 1:
+		X([q0]); 
+		x0 := measure(q0); 
+		if c = 0:
+			HALT
+		if c = 1:
+			x0 := measure(q0); 
+			if c = 0:
+				HALT
+			if c = 1:
+				X([q0]); 
+				HALT
+
+} ⊕_0.337231 {
+	x0 := measure(q0); 
+	if c = 0:
 		x0 := measure(q0); 
 		if c = 0:
 			x0 := measure(q0); 
@@ -86,3 +55,16 @@ if c = 1:
 			if c = 1:
 				X([q0]); 
 				HALT
+	if c = 1:
+		X([q0]); 
+		x0 := measure(q0); 
+		if c = 0:
+			HALT
+		if c = 1:
+			x0 := measure(q0); 
+			if c = 0:
+				HALT
+			if c = 1:
+				X([q0]); 
+				HALT
+}

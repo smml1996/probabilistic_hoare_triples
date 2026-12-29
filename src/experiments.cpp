@@ -22,9 +22,9 @@ cpp_int Experiment::count_naive_strats(const int &horizon, const vector<shared_p
 
     cpp_int result = 1;
 
-    for (auto action : actions) {
+    for (const auto& action : actions) {
         int succ_obs = 1;
-        for (auto ins : action->instruction_sequence) {
+        for (const auto& ins : action->instruction_sequence) {
             if (ins.gate_name == GateName::Meas) {
                 succ_obs *= 2;
             }
@@ -131,11 +131,11 @@ map<cpp_int, Belief> Experiment::get_successor_beliefs(Belief &current_belief, H
     map<cpp_int, Belief> result;
     POMDP pomdp(this->precision);
 
-    for (auto it : current_belief.probs) {
+    for (const auto& it : current_belief.probs) {
         auto current_v = it.first;
         if (this->guard(current_v, embedding, action)) {
             auto successors = action->get_successor_states(spec, current_v);
-            for (auto s_it : successors) {
+            for (const auto& s_it : successors) {
                 auto succ = s_it.first;
                 auto prob = s_it.second;
                 auto obs = succ->get_obs()->get_memory_val();
@@ -381,7 +381,7 @@ void Experiment::run() {
         cout << hardware_name << endl;
         auto embeddings = this->get_hardware_scenarios(hardware_spec);
         int embedding_index = 0;
-        for (auto embedding: embeddings) {
+        for (const auto& embedding: embeddings) {
             for (auto method: this->method_types) {
                 this->set_min_max_horizon(method);
                 this->check_params();
@@ -515,8 +515,8 @@ void Experiment::parse_results() {
         assert(qw_to_spec.find(qw) == qw_to_spec.end());
         qw_to_spec.insert({qw, hs});
     }
-    qw_to_spec.insert({QuantumHardware::CustomHardware, HardwareSpecification(QuantumHardware::CustomHardware, this->with_thermalization, this->optimize)});
-    qw_to_spec.insert({QuantumHardware::CustomHardware1, HardwareSpecification(QuantumHardware::CustomHardware1, this->with_thermalization, this->optimize)});
+    // qw_to_spec.insert({QuantumHardware::CustomHardware, HardwareSpecification(QuantumHardware::CustomHardware, this->with_thermalization, this->optimize)});
+    // qw_to_spec.insert({QuantumHardware::CustomHardware1, HardwareSpecification(QuantumHardware::CustomHardware1, this->with_thermalization, this->optimize)});
 
     filesystem::path parsed_results_path = fs::path("..") / "parsed_results";
 
@@ -567,7 +567,7 @@ void Experiment::parse_results() {
             string quantum_hardware = tokens[0];
             string embedding_index = tokens[1];
             string horizon = tokens[2];
-            double pomdp_build_time = stod(tokens[3]);
+            // double pomdp_build_time = stod(tokens[3]);
             string probability = tokens[4];
             string method_str = tokens[5];
             MethodType method = str_to_method_type(method_str);
@@ -668,7 +668,7 @@ double Experiment::verify(const MethodType &method, HardwareSpecification &hw, s
     if (method == MethodType::SingleDistBellman) {
         auto initial_belief = Belief();
 
-        for (auto it : this->get_initial_distribution(embedding)) {
+        for (const auto& it : this->get_initial_distribution(embedding)) {
             if (this->set_hidden_index) {
                 hidden_index+=1;
             }
@@ -693,7 +693,17 @@ double Experiment::verify(const MethodType &method, HardwareSpecification &hw, s
     double result = 1;
     assert (!initial_beliefs.empty());
     for (auto belief : initial_beliefs) {
-        result = min(result, to_double(this->verify_at_belief(hw, algorithm, belief, embedding)));
+        double temp_ans = 0.0;
+        if (!(*algorithm->action == random_branch)) {
+            temp_ans = to_double(this->verify_at_belief(hw, algorithm, belief, embedding));
+        } else {
+            assert (algorithm->children.size() == algorithm->children_probs.size());
+            for (auto e_child : algorithm->children_probs) {
+                temp_ans += e_child.second * to_double(this->verify_at_belief(hw, algorithm->children[e_child.first], belief, embedding));
+
+            }
+        }
+        result = min(result, temp_ans);
     }
     if (actual_prob != -1) {
         if (!is_close(actual_prob, result, Experiment::round_in_file-1)) {
@@ -736,7 +746,7 @@ MyFloat Experiment::verify_at_belief(HardwareSpecification &spec, shared_ptr<Alg
     auto all_actions = this->get_actions(spec, embedding);
 
     shared_ptr<POMDPAction> action = nullptr;
-    for (auto a : all_actions) {
+    for (const auto& a : all_actions) {
         if (a->name == algorithm->action->name) {
             action = a;
             break;

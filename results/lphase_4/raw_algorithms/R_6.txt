@@ -1,18 +1,7 @@
 {
     "action": {
-        "name": "P1",
-        "seq": [
-            {
-                "c_target": 0,
-                "controls": [],
-                "gate_name": 18,
-                "instruction_type": 0,
-                "matrix": [],
-                "params": [],
-                "params_": [],
-                "target": 1
-            }
-        ]
+        "name": "RANDOM_BRANCH",
+        "seq": []
     },
     "children": [
         {
@@ -49,86 +38,6 @@
                         ]
                     },
                     "children": [
-                        {
-                            "action": {
-                                "name": "Z0",
-                                "seq": [
-                                    {
-                                        "c_target": -1,
-                                        "controls": [],
-                                        "gate_name": 3,
-                                        "instruction_type": 2,
-                                        "matrix": [],
-                                        "params": [],
-                                        "params_": [],
-                                        "target": 0
-                                    }
-                                ]
-                            },
-                            "children": [
-                                {
-                                    "action": {
-                                        "name": "Z0",
-                                        "seq": [
-                                            {
-                                                "c_target": -1,
-                                                "controls": [],
-                                                "gate_name": 3,
-                                                "instruction_type": 2,
-                                                "matrix": [],
-                                                "params": [],
-                                                "params_": [],
-                                                "target": 0
-                                            }
-                                        ]
-                                    },
-                                    "children": [
-                                        {
-                                            "action": {
-                                                "name": "Z0",
-                                                "seq": [
-                                                    {
-                                                        "c_target": -1,
-                                                        "controls": [],
-                                                        "gate_name": 3,
-                                                        "instruction_type": 2,
-                                                        "matrix": [],
-                                                        "params": [],
-                                                        "params_": [],
-                                                        "target": 0
-                                                    }
-                                                ]
-                                            },
-                                            "children": [
-                                                {
-                                                    "action": {
-                                                        "name": "HALT__",
-                                                        "seq": []
-                                                    },
-                                                    "children": [],
-                                                    "children_probs": [],
-                                                    "classical_state": "2",
-                                                    "depth": -1,
-                                                    "precision": 0
-                                                }
-                                            ],
-                                            "children_probs": [],
-                                            "classical_state": "2",
-                                            "depth": 1,
-                                            "precision": 64
-                                        }
-                                    ],
-                                    "children_probs": [],
-                                    "classical_state": "2",
-                                    "depth": 2,
-                                    "precision": 64
-                                }
-                            ],
-                            "children_probs": [],
-                            "classical_state": "0",
-                            "depth": 3,
-                            "precision": 64
-                        },
                         {
                             "action": {
                                 "name": "P1",
@@ -188,54 +97,134 @@
                                                     "children": [],
                                                     "children_probs": [],
                                                     "classical_state": "2",
-                                                    "depth": -1,
-                                                    "precision": 0
+                                                    "depth": 2,
+                                                    "precision": -1
                                                 }
                                             ],
                                             "children_probs": [],
                                             "classical_state": "0",
-                                            "depth": 1,
-                                            "precision": 64
+                                            "depth": 3,
+                                            "precision": -1
                                         },
                                         {
                                             "action": {
-                                                "name": "Z0",
+                                                "name": "P1",
                                                 "seq": [
                                                     {
-                                                        "c_target": -1,
+                                                        "c_target": 0,
                                                         "controls": [],
-                                                        "gate_name": 3,
-                                                        "instruction_type": 2,
+                                                        "gate_name": 18,
+                                                        "instruction_type": 0,
                                                         "matrix": [],
                                                         "params": [],
                                                         "params_": [],
-                                                        "target": 0
+                                                        "target": 1
                                                     }
                                                 ]
                                             },
                                             "children": [
                                                 {
                                                     "action": {
-                                                        "name": "HALT__",
-                                                        "seq": []
+                                                        "name": "Z0",
+                                                        "seq": [
+                                                            {
+                                                                "c_target": -1,
+                                                                "controls": [],
+                                                                "gate_name": 3,
+                                                                "instruction_type": 2,
+                                                                "matrix": [],
+                                                                "params": [],
+                                                                "params_": [],
+                                                                "target": 0
+                                                            }
+                                                        ]
                                                     },
-                                                    "children": [],
+                                                    "children": [
+                                                        {
+                                                            "action": {
+                                                                "name": "HALT__",
+                                                                "seq": []
+                                                            },
+                                                            "children": [],
+                                                            "children_probs": [],
+                                                            "classical_state": "2",
+                                                            "depth": 1,
+                                                            "precision": -1
+                                                        }
+                                                    ],
                                                     "children_probs": [],
-                                                    "classical_state": "3",
-                                                    "depth": -1,
-                                                    "precision": 0
+                                                    "classical_state": "0",
+                                                    "depth": 2,
+                                                    "precision": -1
+                                                },
+                                                {
+                                                    "action": {
+                                                        "name": "Z0",
+                                                        "seq": [
+                                                            {
+                                                                "c_target": -1,
+                                                                "controls": [],
+                                                                "gate_name": 3,
+                                                                "instruction_type": 2,
+                                                                "matrix": [],
+                                                                "params": [],
+                                                                "params_": [],
+                                                                "target": 0
+                                                            }
+                                                        ]
+                                                    },
+                                                    "children": [
+                                                        {
+                                                            "action": {
+                                                                "name": "X0",
+                                                                "seq": [
+                                                                    {
+                                                                        "c_target": -1,
+                                                                        "controls": [],
+                                                                        "gate_name": 1,
+                                                                        "instruction_type": 2,
+                                                                        "matrix": [],
+                                                                        "params": [],
+                                                                        "params_": [],
+                                                                        "target": 0
+                                                                    }
+                                                                ]
+                                                            },
+                                                            "children": [
+                                                                {
+                                                                    "action": {
+                                                                        "name": "HALT__",
+                                                                        "seq": []
+                                                                    },
+                                                                    "children": [],
+                                                                    "children_probs": [],
+                                                                    "classical_state": "3",
+                                                                    "depth": 0,
+                                                                    "precision": -1
+                                                                }
+                                                            ],
+                                                            "children_probs": [],
+                                                            "classical_state": "3",
+                                                            "depth": 1,
+                                                            "precision": -1
+                                                        }
+                                                    ],
+                                                    "children_probs": [],
+                                                    "classical_state": "1",
+                                                    "depth": 2,
+                                                    "precision": -1
                                                 }
                                             ],
                                             "children_probs": [],
                                             "classical_state": "1",
-                                            "depth": 1,
-                                            "precision": 64
+                                            "depth": 3,
+                                            "precision": -1
                                         }
                                     ],
                                     "children_probs": [],
                                     "classical_state": "0",
-                                    "depth": 2,
-                                    "precision": 64
+                                    "depth": 4,
+                                    "precision": -1
                                 },
                                 {
                                     "action": {
@@ -256,37 +245,117 @@
                                     "children": [
                                         {
                                             "action": {
-                                                "name": "Z0",
+                                                "name": "P1",
                                                 "seq": [
                                                     {
-                                                        "c_target": -1,
+                                                        "c_target": 0,
                                                         "controls": [],
-                                                        "gate_name": 3,
-                                                        "instruction_type": 2,
+                                                        "gate_name": 18,
+                                                        "instruction_type": 0,
                                                         "matrix": [],
                                                         "params": [],
                                                         "params_": [],
-                                                        "target": 0
+                                                        "target": 1
                                                     }
                                                 ]
                                             },
                                             "children": [
                                                 {
                                                     "action": {
-                                                        "name": "HALT__",
-                                                        "seq": []
+                                                        "name": "Z0",
+                                                        "seq": [
+                                                            {
+                                                                "c_target": -1,
+                                                                "controls": [],
+                                                                "gate_name": 3,
+                                                                "instruction_type": 2,
+                                                                "matrix": [],
+                                                                "params": [],
+                                                                "params_": [],
+                                                                "target": 0
+                                                            }
+                                                        ]
                                                     },
-                                                    "children": [],
+                                                    "children": [
+                                                        {
+                                                            "action": {
+                                                                "name": "HALT__",
+                                                                "seq": []
+                                                            },
+                                                            "children": [],
+                                                            "children_probs": [],
+                                                            "classical_state": "2",
+                                                            "depth": 1,
+                                                            "precision": -1
+                                                        }
+                                                    ],
                                                     "children_probs": [],
-                                                    "classical_state": "2",
-                                                    "depth": -1,
-                                                    "precision": 0
+                                                    "classical_state": "0",
+                                                    "depth": 2,
+                                                    "precision": -1
+                                                },
+                                                {
+                                                    "action": {
+                                                        "name": "Z0",
+                                                        "seq": [
+                                                            {
+                                                                "c_target": -1,
+                                                                "controls": [],
+                                                                "gate_name": 3,
+                                                                "instruction_type": 2,
+                                                                "matrix": [],
+                                                                "params": [],
+                                                                "params_": [],
+                                                                "target": 0
+                                                            }
+                                                        ]
+                                                    },
+                                                    "children": [
+                                                        {
+                                                            "action": {
+                                                                "name": "X0",
+                                                                "seq": [
+                                                                    {
+                                                                        "c_target": -1,
+                                                                        "controls": [],
+                                                                        "gate_name": 1,
+                                                                        "instruction_type": 2,
+                                                                        "matrix": [],
+                                                                        "params": [],
+                                                                        "params_": [],
+                                                                        "target": 0
+                                                                    }
+                                                                ]
+                                                            },
+                                                            "children": [
+                                                                {
+                                                                    "action": {
+                                                                        "name": "HALT__",
+                                                                        "seq": []
+                                                                    },
+                                                                    "children": [],
+                                                                    "children_probs": [],
+                                                                    "classical_state": "3",
+                                                                    "depth": 0,
+                                                                    "precision": -1
+                                                                }
+                                                            ],
+                                                            "children_probs": [],
+                                                            "classical_state": "3",
+                                                            "depth": 1,
+                                                            "precision": -1
+                                                        }
+                                                    ],
+                                                    "children_probs": [],
+                                                    "classical_state": "1",
+                                                    "depth": 2,
+                                                    "precision": -1
                                                 }
                                             ],
                                             "children_probs": [],
                                             "classical_state": "0",
-                                            "depth": 1,
-                                            "precision": 64
+                                            "depth": 3,
+                                            "precision": -1
                                         },
                                         {
                                             "action": {
@@ -330,38 +399,358 @@
                                                             "children": [],
                                                             "children_probs": [],
                                                             "classical_state": "3",
-                                                            "depth": -1,
-                                                            "precision": 0
+                                                            "depth": 1,
+                                                            "precision": -1
                                                         }
                                                     ],
                                                     "children_probs": [],
                                                     "classical_state": "3",
-                                                    "depth": 1,
-                                                    "precision": 64
+                                                    "depth": 2,
+                                                    "precision": -1
                                                 }
                                             ],
                                             "children_probs": [],
                                             "classical_state": "1",
-                                            "depth": 2,
-                                            "precision": 64
+                                            "depth": 3,
+                                            "precision": -1
                                         }
                                     ],
                                     "children_probs": [],
                                     "classical_state": "1",
-                                    "depth": 3,
-                                    "precision": 64
+                                    "depth": 4,
+                                    "precision": -1
+                                }
+                            ],
+                            "children_probs": [],
+                            "classical_state": "0",
+                            "depth": 5,
+                            "precision": -1
+                        },
+                        {
+                            "action": {
+                                "name": "P1",
+                                "seq": [
+                                    {
+                                        "c_target": 0,
+                                        "controls": [],
+                                        "gate_name": 18,
+                                        "instruction_type": 0,
+                                        "matrix": [],
+                                        "params": [],
+                                        "params_": [],
+                                        "target": 1
+                                    }
+                                ]
+                            },
+                            "children": [
+                                {
+                                    "action": {
+                                        "name": "P1",
+                                        "seq": [
+                                            {
+                                                "c_target": 0,
+                                                "controls": [],
+                                                "gate_name": 18,
+                                                "instruction_type": 0,
+                                                "matrix": [],
+                                                "params": [],
+                                                "params_": [],
+                                                "target": 1
+                                            }
+                                        ]
+                                    },
+                                    "children": [
+                                        {
+                                            "action": {
+                                                "name": "P1",
+                                                "seq": [
+                                                    {
+                                                        "c_target": 0,
+                                                        "controls": [],
+                                                        "gate_name": 18,
+                                                        "instruction_type": 0,
+                                                        "matrix": [],
+                                                        "params": [],
+                                                        "params_": [],
+                                                        "target": 1
+                                                    }
+                                                ]
+                                            },
+                                            "children": [
+                                                {
+                                                    "action": {
+                                                        "name": "Z0",
+                                                        "seq": [
+                                                            {
+                                                                "c_target": -1,
+                                                                "controls": [],
+                                                                "gate_name": 3,
+                                                                "instruction_type": 2,
+                                                                "matrix": [],
+                                                                "params": [],
+                                                                "params_": [],
+                                                                "target": 0
+                                                            }
+                                                        ]
+                                                    },
+                                                    "children": [
+                                                        {
+                                                            "action": {
+                                                                "name": "HALT__",
+                                                                "seq": []
+                                                            },
+                                                            "children": [],
+                                                            "children_probs": [],
+                                                            "classical_state": "2",
+                                                            "depth": 1,
+                                                            "precision": -1
+                                                        }
+                                                    ],
+                                                    "children_probs": [],
+                                                    "classical_state": "0",
+                                                    "depth": 2,
+                                                    "precision": -1
+                                                },
+                                                {
+                                                    "action": {
+                                                        "name": "Z0",
+                                                        "seq": [
+                                                            {
+                                                                "c_target": -1,
+                                                                "controls": [],
+                                                                "gate_name": 3,
+                                                                "instruction_type": 2,
+                                                                "matrix": [],
+                                                                "params": [],
+                                                                "params_": [],
+                                                                "target": 0
+                                                            }
+                                                        ]
+                                                    },
+                                                    "children": [
+                                                        {
+                                                            "action": {
+                                                                "name": "X0",
+                                                                "seq": [
+                                                                    {
+                                                                        "c_target": -1,
+                                                                        "controls": [],
+                                                                        "gate_name": 1,
+                                                                        "instruction_type": 2,
+                                                                        "matrix": [],
+                                                                        "params": [],
+                                                                        "params_": [],
+                                                                        "target": 0
+                                                                    }
+                                                                ]
+                                                            },
+                                                            "children": [
+                                                                {
+                                                                    "action": {
+                                                                        "name": "HALT__",
+                                                                        "seq": []
+                                                                    },
+                                                                    "children": [],
+                                                                    "children_probs": [],
+                                                                    "classical_state": "3",
+                                                                    "depth": 0,
+                                                                    "precision": -1
+                                                                }
+                                                            ],
+                                                            "children_probs": [],
+                                                            "classical_state": "3",
+                                                            "depth": 1,
+                                                            "precision": -1
+                                                        }
+                                                    ],
+                                                    "children_probs": [],
+                                                    "classical_state": "1",
+                                                    "depth": 2,
+                                                    "precision": -1
+                                                }
+                                            ],
+                                            "children_probs": [],
+                                            "classical_state": "0",
+                                            "depth": 3,
+                                            "precision": -1
+                                        },
+                                        {
+                                            "action": {
+                                                "name": "Z0",
+                                                "seq": [
+                                                    {
+                                                        "c_target": -1,
+                                                        "controls": [],
+                                                        "gate_name": 3,
+                                                        "instruction_type": 2,
+                                                        "matrix": [],
+                                                        "params": [],
+                                                        "params_": [],
+                                                        "target": 0
+                                                    }
+                                                ]
+                                            },
+                                            "children": [
+                                                {
+                                                    "action": {
+                                                        "name": "X0",
+                                                        "seq": [
+                                                            {
+                                                                "c_target": -1,
+                                                                "controls": [],
+                                                                "gate_name": 1,
+                                                                "instruction_type": 2,
+                                                                "matrix": [],
+                                                                "params": [],
+                                                                "params_": [],
+                                                                "target": 0
+                                                            }
+                                                        ]
+                                                    },
+                                                    "children": [
+                                                        {
+                                                            "action": {
+                                                                "name": "HALT__",
+                                                                "seq": []
+                                                            },
+                                                            "children": [],
+                                                            "children_probs": [],
+                                                            "classical_state": "3",
+                                                            "depth": 1,
+                                                            "precision": -1
+                                                        }
+                                                    ],
+                                                    "children_probs": [],
+                                                    "classical_state": "3",
+                                                    "depth": 2,
+                                                    "precision": -1
+                                                }
+                                            ],
+                                            "children_probs": [],
+                                            "classical_state": "1",
+                                            "depth": 3,
+                                            "precision": -1
+                                        }
+                                    ],
+                                    "children_probs": [],
+                                    "classical_state": "0",
+                                    "depth": 4,
+                                    "precision": -1
+                                },
+                                {
+                                    "action": {
+                                        "name": "Z0",
+                                        "seq": [
+                                            {
+                                                "c_target": -1,
+                                                "controls": [],
+                                                "gate_name": 3,
+                                                "instruction_type": 2,
+                                                "matrix": [],
+                                                "params": [],
+                                                "params_": [],
+                                                "target": 0
+                                            }
+                                        ]
+                                    },
+                                    "children": [
+                                        {
+                                            "action": {
+                                                "name": "Z0",
+                                                "seq": [
+                                                    {
+                                                        "c_target": -1,
+                                                        "controls": [],
+                                                        "gate_name": 3,
+                                                        "instruction_type": 2,
+                                                        "matrix": [],
+                                                        "params": [],
+                                                        "params_": [],
+                                                        "target": 0
+                                                    }
+                                                ]
+                                            },
+                                            "children": [
+                                                {
+                                                    "action": {
+                                                        "name": "Z0",
+                                                        "seq": [
+                                                            {
+                                                                "c_target": -1,
+                                                                "controls": [],
+                                                                "gate_name": 3,
+                                                                "instruction_type": 2,
+                                                                "matrix": [],
+                                                                "params": [],
+                                                                "params_": [],
+                                                                "target": 0
+                                                            }
+                                                        ]
+                                                    },
+                                                    "children": [
+                                                        {
+                                                            "action": {
+                                                                "name": "X0",
+                                                                "seq": [
+                                                                    {
+                                                                        "c_target": -1,
+                                                                        "controls": [],
+                                                                        "gate_name": 1,
+                                                                        "instruction_type": 2,
+                                                                        "matrix": [],
+                                                                        "params": [],
+                                                                        "params_": [],
+                                                                        "target": 0
+                                                                    }
+                                                                ]
+                                                            },
+                                                            "children": [
+                                                                {
+                                                                    "action": {
+                                                                        "name": "HALT__",
+                                                                        "seq": []
+                                                                    },
+                                                                    "children": [],
+                                                                    "children_probs": [],
+                                                                    "classical_state": "3",
+                                                                    "depth": 0,
+                                                                    "precision": -1
+                                                                }
+                                                            ],
+                                                            "children_probs": [],
+                                                            "classical_state": "3",
+                                                            "depth": 1,
+                                                            "precision": -1
+                                                        }
+                                                    ],
+                                                    "children_probs": [],
+                                                    "classical_state": "3",
+                                                    "depth": 2,
+                                                    "precision": -1
+                                                }
+                                            ],
+                                            "children_probs": [],
+                                            "classical_state": "3",
+                                            "depth": 3,
+                                            "precision": -1
+                                        }
+                                    ],
+                                    "children_probs": [],
+                                    "classical_state": "1",
+                                    "depth": 4,
+                                    "precision": -1
                                 }
                             ],
                             "children_probs": [],
                             "classical_state": "1",
-                            "depth": 4,
-                            "precision": 64
+                            "depth": 5,
+                            "precision": -1
                         }
                     ],
                     "children_probs": [],
                     "classical_state": "0",
-                    "depth": 5,
-                    "precision": 64
+                    "depth": 6,
+                    "precision": -1
                 },
                 {
                     "action": {
@@ -416,128 +805,117 @@
                                     "children": [
                                         {
                                             "action": {
-                                                "name": "Z0",
+                                                "name": "P1",
                                                 "seq": [
                                                     {
-                                                        "c_target": -1,
+                                                        "c_target": 0,
                                                         "controls": [],
-                                                        "gate_name": 3,
-                                                        "instruction_type": 2,
+                                                        "gate_name": 18,
+                                                        "instruction_type": 0,
                                                         "matrix": [],
                                                         "params": [],
                                                         "params_": [],
-                                                        "target": 0
+                                                        "target": 1
                                                     }
                                                 ]
                                             },
                                             "children": [
                                                 {
                                                     "action": {
-                                                        "name": "HALT__",
-                                                        "seq": []
+                                                        "name": "Z0",
+                                                        "seq": [
+                                                            {
+                                                                "c_target": -1,
+                                                                "controls": [],
+                                                                "gate_name": 3,
+                                                                "instruction_type": 2,
+                                                                "matrix": [],
+                                                                "params": [],
+                                                                "params_": [],
+                                                                "target": 0
+                                                            }
+                                                        ]
                                                     },
-                                                    "children": [],
+                                                    "children": [
+                                                        {
+                                                            "action": {
+                                                                "name": "HALT__",
+                                                                "seq": []
+                                                            },
+                                                            "children": [],
+                                                            "children_probs": [],
+                                                            "classical_state": "2",
+                                                            "depth": 1,
+                                                            "precision": -1
+                                                        }
+                                                    ],
                                                     "children_probs": [],
-                                                    "classical_state": "2",
-                                                    "depth": -1,
-                                                    "precision": 0
+                                                    "classical_state": "0",
+                                                    "depth": 2,
+                                                    "precision": -1
+                                                },
+                                                {
+                                                    "action": {
+                                                        "name": "Z0",
+                                                        "seq": [
+                                                            {
+                                                                "c_target": -1,
+                                                                "controls": [],
+                                                                "gate_name": 3,
+                                                                "instruction_type": 2,
+                                                                "matrix": [],
+                                                                "params": [],
+                                                                "params_": [],
+                                                                "target": 0
+                                                            }
+                                                        ]
+                                                    },
+                                                    "children": [
+                                                        {
+                                                            "action": {
+                                                                "name": "X0",
+                                                                "seq": [
+                                                                    {
+                                                                        "c_target": -1,
+                                                                        "controls": [],
+                                                                        "gate_name": 1,
+                                                                        "instruction_type": 2,
+                                                                        "matrix": [],
+                                                                        "params": [],
+                                                                        "params_": [],
+                                                                        "target": 0
+                                                                    }
+                                                                ]
+                                                            },
+                                                            "children": [
+                                                                {
+                                                                    "action": {
+                                                                        "name": "HALT__",
+                                                                        "seq": []
+                                                                    },
+                                                                    "children": [],
+                                                                    "children_probs": [],
+                                                                    "classical_state": "3",
+                                                                    "depth": 0,
+                                                                    "precision": -1
+                                                                }
+                                                            ],
+                                                            "children_probs": [],
+                                                            "classical_state": "3",
+                                                            "depth": 1,
+                                                            "precision": -1
+                                                        }
+                                                    ],
+                                                    "children_probs": [],
+                                                    "classical_state": "1",
+                                                    "depth": 2,
+                                                    "precision": -1
                                                 }
                                             ],
                                             "children_probs": [],
                                             "classical_state": "0",
-                                            "depth": 1,
-                                            "precision": 64
-                                        },
-                                        {
-                                            "action": {
-                                                "name": "Z0",
-                                                "seq": [
-                                                    {
-                                                        "c_target": -1,
-                                                        "controls": [],
-                                                        "gate_name": 3,
-                                                        "instruction_type": 2,
-                                                        "matrix": [],
-                                                        "params": [],
-                                                        "params_": [],
-                                                        "target": 0
-                                                    }
-                                                ]
-                                            },
-                                            "children": [
-                                                {
-                                                    "action": {
-                                                        "name": "HALT__",
-                                                        "seq": []
-                                                    },
-                                                    "children": [],
-                                                    "children_probs": [],
-                                                    "classical_state": "3",
-                                                    "depth": -1,
-                                                    "precision": 0
-                                                }
-                                            ],
-                                            "children_probs": [],
-                                            "classical_state": "1",
-                                            "depth": 1,
-                                            "precision": 64
-                                        }
-                                    ],
-                                    "children_probs": [],
-                                    "classical_state": "0",
-                                    "depth": 2,
-                                    "precision": 64
-                                },
-                                {
-                                    "action": {
-                                        "name": "P1",
-                                        "seq": [
-                                            {
-                                                "c_target": 0,
-                                                "controls": [],
-                                                "gate_name": 18,
-                                                "instruction_type": 0,
-                                                "matrix": [],
-                                                "params": [],
-                                                "params_": [],
-                                                "target": 1
-                                            }
-                                        ]
-                                    },
-                                    "children": [
-                                        {
-                                            "action": {
-                                                "name": "Z0",
-                                                "seq": [
-                                                    {
-                                                        "c_target": -1,
-                                                        "controls": [],
-                                                        "gate_name": 3,
-                                                        "instruction_type": 2,
-                                                        "matrix": [],
-                                                        "params": [],
-                                                        "params_": [],
-                                                        "target": 0
-                                                    }
-                                                ]
-                                            },
-                                            "children": [
-                                                {
-                                                    "action": {
-                                                        "name": "HALT__",
-                                                        "seq": []
-                                                    },
-                                                    "children": [],
-                                                    "children_probs": [],
-                                                    "classical_state": "2",
-                                                    "depth": -1,
-                                                    "precision": 0
-                                                }
-                                            ],
-                                            "children_probs": [],
-                                            "classical_state": "0",
-                                            "depth": 1,
-                                            "precision": 64
+                                            "depth": 3,
+                                            "precision": -1
                                         },
                                         {
                                             "action": {
@@ -581,163 +959,26 @@
                                                             "children": [],
                                                             "children_probs": [],
                                                             "classical_state": "3",
-                                                            "depth": -1,
-                                                            "precision": 0
+                                                            "depth": 1,
+                                                            "precision": -1
                                                         }
                                                     ],
                                                     "children_probs": [],
                                                     "classical_state": "3",
-                                                    "depth": 1,
-                                                    "precision": 64
+                                                    "depth": 2,
+                                                    "precision": -1
                                                 }
                                             ],
                                             "children_probs": [],
                                             "classical_state": "1",
-                                            "depth": 2,
-                                            "precision": 64
-                                        }
-                                    ],
-                                    "children_probs": [],
-                                    "classical_state": "1",
-                                    "depth": 3,
-                                    "precision": 64
-                                }
-                            ],
-                            "children_probs": [],
-                            "classical_state": "0",
-                            "depth": 4,
-                            "precision": 64
-                        },
-                        {
-                            "action": {
-                                "name": "P1",
-                                "seq": [
-                                    {
-                                        "c_target": 0,
-                                        "controls": [],
-                                        "gate_name": 18,
-                                        "instruction_type": 0,
-                                        "matrix": [],
-                                        "params": [],
-                                        "params_": [],
-                                        "target": 1
-                                    }
-                                ]
-                            },
-                            "children": [
-                                {
-                                    "action": {
-                                        "name": "P1",
-                                        "seq": [
-                                            {
-                                                "c_target": 0,
-                                                "controls": [],
-                                                "gate_name": 18,
-                                                "instruction_type": 0,
-                                                "matrix": [],
-                                                "params": [],
-                                                "params_": [],
-                                                "target": 1
-                                            }
-                                        ]
-                                    },
-                                    "children": [
-                                        {
-                                            "action": {
-                                                "name": "Z0",
-                                                "seq": [
-                                                    {
-                                                        "c_target": -1,
-                                                        "controls": [],
-                                                        "gate_name": 3,
-                                                        "instruction_type": 2,
-                                                        "matrix": [],
-                                                        "params": [],
-                                                        "params_": [],
-                                                        "target": 0
-                                                    }
-                                                ]
-                                            },
-                                            "children": [
-                                                {
-                                                    "action": {
-                                                        "name": "HALT__",
-                                                        "seq": []
-                                                    },
-                                                    "children": [],
-                                                    "children_probs": [],
-                                                    "classical_state": "2",
-                                                    "depth": -1,
-                                                    "precision": 0
-                                                }
-                                            ],
-                                            "children_probs": [],
-                                            "classical_state": "0",
-                                            "depth": 1,
-                                            "precision": 64
-                                        },
-                                        {
-                                            "action": {
-                                                "name": "Z0",
-                                                "seq": [
-                                                    {
-                                                        "c_target": -1,
-                                                        "controls": [],
-                                                        "gate_name": 3,
-                                                        "instruction_type": 2,
-                                                        "matrix": [],
-                                                        "params": [],
-                                                        "params_": [],
-                                                        "target": 0
-                                                    }
-                                                ]
-                                            },
-                                            "children": [
-                                                {
-                                                    "action": {
-                                                        "name": "X0",
-                                                        "seq": [
-                                                            {
-                                                                "c_target": -1,
-                                                                "controls": [],
-                                                                "gate_name": 1,
-                                                                "instruction_type": 2,
-                                                                "matrix": [],
-                                                                "params": [],
-                                                                "params_": [],
-                                                                "target": 0
-                                                            }
-                                                        ]
-                                                    },
-                                                    "children": [
-                                                        {
-                                                            "action": {
-                                                                "name": "HALT__",
-                                                                "seq": []
-                                                            },
-                                                            "children": [],
-                                                            "children_probs": [],
-                                                            "classical_state": "3",
-                                                            "depth": -1,
-                                                            "precision": 0
-                                                        }
-                                                    ],
-                                                    "children_probs": [],
-                                                    "classical_state": "3",
-                                                    "depth": 1,
-                                                    "precision": 64
-                                                }
-                                            ],
-                                            "children_probs": [],
-                                            "classical_state": "1",
-                                            "depth": 2,
-                                            "precision": 64
+                                            "depth": 3,
+                                            "precision": -1
                                         }
                                     ],
                                     "children_probs": [],
                                     "classical_state": "0",
-                                    "depth": 3,
-                                    "precision": 64
+                                    "depth": 4,
+                                    "precision": -1
                                 },
                                 {
                                     "action": {
@@ -758,12 +999,12 @@
                                     "children": [
                                         {
                                             "action": {
-                                                "name": "X0",
+                                                "name": "Z0",
                                                 "seq": [
                                                     {
                                                         "c_target": -1,
                                                         "controls": [],
-                                                        "gate_name": 1,
+                                                        "gate_name": 3,
                                                         "instruction_type": 2,
                                                         "matrix": [],
                                                         "params": [],
@@ -775,44 +1016,193 @@
                                             "children": [
                                                 {
                                                     "action": {
-                                                        "name": "HALT__",
-                                                        "seq": []
+                                                        "name": "Z0",
+                                                        "seq": [
+                                                            {
+                                                                "c_target": -1,
+                                                                "controls": [],
+                                                                "gate_name": 3,
+                                                                "instruction_type": 2,
+                                                                "matrix": [],
+                                                                "params": [],
+                                                                "params_": [],
+                                                                "target": 0
+                                                            }
+                                                        ]
                                                     },
-                                                    "children": [],
+                                                    "children": [
+                                                        {
+                                                            "action": {
+                                                                "name": "X0",
+                                                                "seq": [
+                                                                    {
+                                                                        "c_target": -1,
+                                                                        "controls": [],
+                                                                        "gate_name": 1,
+                                                                        "instruction_type": 2,
+                                                                        "matrix": [],
+                                                                        "params": [],
+                                                                        "params_": [],
+                                                                        "target": 0
+                                                                    }
+                                                                ]
+                                                            },
+                                                            "children": [
+                                                                {
+                                                                    "action": {
+                                                                        "name": "HALT__",
+                                                                        "seq": []
+                                                                    },
+                                                                    "children": [],
+                                                                    "children_probs": [],
+                                                                    "classical_state": "3",
+                                                                    "depth": 0,
+                                                                    "precision": -1
+                                                                }
+                                                            ],
+                                                            "children_probs": [],
+                                                            "classical_state": "3",
+                                                            "depth": 1,
+                                                            "precision": -1
+                                                        }
+                                                    ],
                                                     "children_probs": [],
                                                     "classical_state": "3",
-                                                    "depth": -1,
-                                                    "precision": 0
+                                                    "depth": 2,
+                                                    "precision": -1
                                                 }
                                             ],
                                             "children_probs": [],
                                             "classical_state": "3",
-                                            "depth": 1,
-                                            "precision": 64
+                                            "depth": 3,
+                                            "precision": -1
                                         }
                                     ],
                                     "children_probs": [],
                                     "classical_state": "1",
-                                    "depth": 2,
-                                    "precision": 64
+                                    "depth": 4,
+                                    "precision": -1
+                                }
+                            ],
+                            "children_probs": [],
+                            "classical_state": "0",
+                            "depth": 5,
+                            "precision": -1
+                        },
+                        {
+                            "action": {
+                                "name": "Z0",
+                                "seq": [
+                                    {
+                                        "c_target": -1,
+                                        "controls": [],
+                                        "gate_name": 3,
+                                        "instruction_type": 2,
+                                        "matrix": [],
+                                        "params": [],
+                                        "params_": [],
+                                        "target": 0
+                                    }
+                                ]
+                            },
+                            "children": [
+                                {
+                                    "action": {
+                                        "name": "Z0",
+                                        "seq": [
+                                            {
+                                                "c_target": -1,
+                                                "controls": [],
+                                                "gate_name": 3,
+                                                "instruction_type": 2,
+                                                "matrix": [],
+                                                "params": [],
+                                                "params_": [],
+                                                "target": 0
+                                            }
+                                        ]
+                                    },
+                                    "children": [
+                                        {
+                                            "action": {
+                                                "name": "Z0",
+                                                "seq": [
+                                                    {
+                                                        "c_target": -1,
+                                                        "controls": [],
+                                                        "gate_name": 3,
+                                                        "instruction_type": 2,
+                                                        "matrix": [],
+                                                        "params": [],
+                                                        "params_": [],
+                                                        "target": 0
+                                                    }
+                                                ]
+                                            },
+                                            "children": [
+                                                {
+                                                    "action": {
+                                                        "name": "X0",
+                                                        "seq": [
+                                                            {
+                                                                "c_target": -1,
+                                                                "controls": [],
+                                                                "gate_name": 1,
+                                                                "instruction_type": 2,
+                                                                "matrix": [],
+                                                                "params": [],
+                                                                "params_": [],
+                                                                "target": 0
+                                                            }
+                                                        ]
+                                                    },
+                                                    "children": [
+                                                        {
+                                                            "action": {
+                                                                "name": "HALT__",
+                                                                "seq": []
+                                                            },
+                                                            "children": [],
+                                                            "children_probs": [],
+                                                            "classical_state": "3",
+                                                            "depth": 1,
+                                                            "precision": -1
+                                                        }
+                                                    ],
+                                                    "children_probs": [],
+                                                    "classical_state": "3",
+                                                    "depth": 2,
+                                                    "precision": -1
+                                                }
+                                            ],
+                                            "children_probs": [],
+                                            "classical_state": "3",
+                                            "depth": 3,
+                                            "precision": -1
+                                        }
+                                    ],
+                                    "children_probs": [],
+                                    "classical_state": "3",
+                                    "depth": 4,
+                                    "precision": -1
                                 }
                             ],
                             "children_probs": [],
                             "classical_state": "1",
-                            "depth": 4,
-                            "precision": 64
+                            "depth": 5,
+                            "precision": -1
                         }
                     ],
                     "children_probs": [],
                     "classical_state": "1",
-                    "depth": 5,
-                    "precision": 64
+                    "depth": 6,
+                    "precision": -1
                 }
             ],
             "children_probs": [],
             "classical_state": "0",
-            "depth": 6,
-            "precision": 64
+            "depth": 7,
+            "precision": -1
         },
         {
             "action": {
@@ -884,128 +1274,117 @@
                                     "children": [
                                         {
                                             "action": {
-                                                "name": "Z0",
+                                                "name": "P1",
                                                 "seq": [
                                                     {
-                                                        "c_target": -1,
+                                                        "c_target": 0,
                                                         "controls": [],
-                                                        "gate_name": 3,
-                                                        "instruction_type": 2,
+                                                        "gate_name": 18,
+                                                        "instruction_type": 0,
                                                         "matrix": [],
                                                         "params": [],
                                                         "params_": [],
-                                                        "target": 0
+                                                        "target": 1
                                                     }
                                                 ]
                                             },
                                             "children": [
                                                 {
                                                     "action": {
-                                                        "name": "HALT__",
-                                                        "seq": []
+                                                        "name": "Z0",
+                                                        "seq": [
+                                                            {
+                                                                "c_target": -1,
+                                                                "controls": [],
+                                                                "gate_name": 3,
+                                                                "instruction_type": 2,
+                                                                "matrix": [],
+                                                                "params": [],
+                                                                "params_": [],
+                                                                "target": 0
+                                                            }
+                                                        ]
                                                     },
-                                                    "children": [],
+                                                    "children": [
+                                                        {
+                                                            "action": {
+                                                                "name": "HALT__",
+                                                                "seq": []
+                                                            },
+                                                            "children": [],
+                                                            "children_probs": [],
+                                                            "classical_state": "2",
+                                                            "depth": 1,
+                                                            "precision": -1
+                                                        }
+                                                    ],
                                                     "children_probs": [],
-                                                    "classical_state": "2",
-                                                    "depth": -1,
-                                                    "precision": 0
+                                                    "classical_state": "0",
+                                                    "depth": 2,
+                                                    "precision": -1
+                                                },
+                                                {
+                                                    "action": {
+                                                        "name": "Z0",
+                                                        "seq": [
+                                                            {
+                                                                "c_target": -1,
+                                                                "controls": [],
+                                                                "gate_name": 3,
+                                                                "instruction_type": 2,
+                                                                "matrix": [],
+                                                                "params": [],
+                                                                "params_": [],
+                                                                "target": 0
+                                                            }
+                                                        ]
+                                                    },
+                                                    "children": [
+                                                        {
+                                                            "action": {
+                                                                "name": "X0",
+                                                                "seq": [
+                                                                    {
+                                                                        "c_target": -1,
+                                                                        "controls": [],
+                                                                        "gate_name": 1,
+                                                                        "instruction_type": 2,
+                                                                        "matrix": [],
+                                                                        "params": [],
+                                                                        "params_": [],
+                                                                        "target": 0
+                                                                    }
+                                                                ]
+                                                            },
+                                                            "children": [
+                                                                {
+                                                                    "action": {
+                                                                        "name": "HALT__",
+                                                                        "seq": []
+                                                                    },
+                                                                    "children": [],
+                                                                    "children_probs": [],
+                                                                    "classical_state": "3",
+                                                                    "depth": 0,
+                                                                    "precision": -1
+                                                                }
+                                                            ],
+                                                            "children_probs": [],
+                                                            "classical_state": "3",
+                                                            "depth": 1,
+                                                            "precision": -1
+                                                        }
+                                                    ],
+                                                    "children_probs": [],
+                                                    "classical_state": "1",
+                                                    "depth": 2,
+                                                    "precision": -1
                                                 }
                                             ],
                                             "children_probs": [],
                                             "classical_state": "0",
-                                            "depth": 1,
-                                            "precision": 64
-                                        },
-                                        {
-                                            "action": {
-                                                "name": "Z0",
-                                                "seq": [
-                                                    {
-                                                        "c_target": -1,
-                                                        "controls": [],
-                                                        "gate_name": 3,
-                                                        "instruction_type": 2,
-                                                        "matrix": [],
-                                                        "params": [],
-                                                        "params_": [],
-                                                        "target": 0
-                                                    }
-                                                ]
-                                            },
-                                            "children": [
-                                                {
-                                                    "action": {
-                                                        "name": "HALT__",
-                                                        "seq": []
-                                                    },
-                                                    "children": [],
-                                                    "children_probs": [],
-                                                    "classical_state": "3",
-                                                    "depth": -1,
-                                                    "precision": 0
-                                                }
-                                            ],
-                                            "children_probs": [],
-                                            "classical_state": "1",
-                                            "depth": 1,
-                                            "precision": 64
-                                        }
-                                    ],
-                                    "children_probs": [],
-                                    "classical_state": "0",
-                                    "depth": 2,
-                                    "precision": 64
-                                },
-                                {
-                                    "action": {
-                                        "name": "P1",
-                                        "seq": [
-                                            {
-                                                "c_target": 0,
-                                                "controls": [],
-                                                "gate_name": 18,
-                                                "instruction_type": 0,
-                                                "matrix": [],
-                                                "params": [],
-                                                "params_": [],
-                                                "target": 1
-                                            }
-                                        ]
-                                    },
-                                    "children": [
-                                        {
-                                            "action": {
-                                                "name": "Z0",
-                                                "seq": [
-                                                    {
-                                                        "c_target": -1,
-                                                        "controls": [],
-                                                        "gate_name": 3,
-                                                        "instruction_type": 2,
-                                                        "matrix": [],
-                                                        "params": [],
-                                                        "params_": [],
-                                                        "target": 0
-                                                    }
-                                                ]
-                                            },
-                                            "children": [
-                                                {
-                                                    "action": {
-                                                        "name": "HALT__",
-                                                        "seq": []
-                                                    },
-                                                    "children": [],
-                                                    "children_probs": [],
-                                                    "classical_state": "2",
-                                                    "depth": -1,
-                                                    "precision": 0
-                                                }
-                                            ],
-                                            "children_probs": [],
-                                            "classical_state": "0",
-                                            "depth": 1,
-                                            "precision": 64
+                                            "depth": 3,
+                                            "precision": -1
                                         },
                                         {
                                             "action": {
@@ -1049,163 +1428,26 @@
                                                             "children": [],
                                                             "children_probs": [],
                                                             "classical_state": "3",
-                                                            "depth": -1,
-                                                            "precision": 0
+                                                            "depth": 1,
+                                                            "precision": -1
                                                         }
                                                     ],
                                                     "children_probs": [],
                                                     "classical_state": "3",
-                                                    "depth": 1,
-                                                    "precision": 64
+                                                    "depth": 2,
+                                                    "precision": -1
                                                 }
                                             ],
                                             "children_probs": [],
                                             "classical_state": "1",
-                                            "depth": 2,
-                                            "precision": 64
-                                        }
-                                    ],
-                                    "children_probs": [],
-                                    "classical_state": "1",
-                                    "depth": 3,
-                                    "precision": 64
-                                }
-                            ],
-                            "children_probs": [],
-                            "classical_state": "0",
-                            "depth": 4,
-                            "precision": 64
-                        },
-                        {
-                            "action": {
-                                "name": "P1",
-                                "seq": [
-                                    {
-                                        "c_target": 0,
-                                        "controls": [],
-                                        "gate_name": 18,
-                                        "instruction_type": 0,
-                                        "matrix": [],
-                                        "params": [],
-                                        "params_": [],
-                                        "target": 1
-                                    }
-                                ]
-                            },
-                            "children": [
-                                {
-                                    "action": {
-                                        "name": "P1",
-                                        "seq": [
-                                            {
-                                                "c_target": 0,
-                                                "controls": [],
-                                                "gate_name": 18,
-                                                "instruction_type": 0,
-                                                "matrix": [],
-                                                "params": [],
-                                                "params_": [],
-                                                "target": 1
-                                            }
-                                        ]
-                                    },
-                                    "children": [
-                                        {
-                                            "action": {
-                                                "name": "Z0",
-                                                "seq": [
-                                                    {
-                                                        "c_target": -1,
-                                                        "controls": [],
-                                                        "gate_name": 3,
-                                                        "instruction_type": 2,
-                                                        "matrix": [],
-                                                        "params": [],
-                                                        "params_": [],
-                                                        "target": 0
-                                                    }
-                                                ]
-                                            },
-                                            "children": [
-                                                {
-                                                    "action": {
-                                                        "name": "HALT__",
-                                                        "seq": []
-                                                    },
-                                                    "children": [],
-                                                    "children_probs": [],
-                                                    "classical_state": "2",
-                                                    "depth": -1,
-                                                    "precision": 0
-                                                }
-                                            ],
-                                            "children_probs": [],
-                                            "classical_state": "0",
-                                            "depth": 1,
-                                            "precision": 64
-                                        },
-                                        {
-                                            "action": {
-                                                "name": "Z0",
-                                                "seq": [
-                                                    {
-                                                        "c_target": -1,
-                                                        "controls": [],
-                                                        "gate_name": 3,
-                                                        "instruction_type": 2,
-                                                        "matrix": [],
-                                                        "params": [],
-                                                        "params_": [],
-                                                        "target": 0
-                                                    }
-                                                ]
-                                            },
-                                            "children": [
-                                                {
-                                                    "action": {
-                                                        "name": "X0",
-                                                        "seq": [
-                                                            {
-                                                                "c_target": -1,
-                                                                "controls": [],
-                                                                "gate_name": 1,
-                                                                "instruction_type": 2,
-                                                                "matrix": [],
-                                                                "params": [],
-                                                                "params_": [],
-                                                                "target": 0
-                                                            }
-                                                        ]
-                                                    },
-                                                    "children": [
-                                                        {
-                                                            "action": {
-                                                                "name": "HALT__",
-                                                                "seq": []
-                                                            },
-                                                            "children": [],
-                                                            "children_probs": [],
-                                                            "classical_state": "3",
-                                                            "depth": -1,
-                                                            "precision": 0
-                                                        }
-                                                    ],
-                                                    "children_probs": [],
-                                                    "classical_state": "3",
-                                                    "depth": 1,
-                                                    "precision": 64
-                                                }
-                                            ],
-                                            "children_probs": [],
-                                            "classical_state": "1",
-                                            "depth": 2,
-                                            "precision": 64
+                                            "depth": 3,
+                                            "precision": -1
                                         }
                                     ],
                                     "children_probs": [],
                                     "classical_state": "0",
-                                    "depth": 3,
-                                    "precision": 64
+                                    "depth": 4,
+                                    "precision": -1
                                 },
                                 {
                                     "action": {
@@ -1226,12 +1468,12 @@
                                     "children": [
                                         {
                                             "action": {
-                                                "name": "X0",
+                                                "name": "Z0",
                                                 "seq": [
                                                     {
                                                         "c_target": -1,
                                                         "controls": [],
-                                                        "gate_name": 1,
+                                                        "gate_name": 3,
                                                         "instruction_type": 2,
                                                         "matrix": [],
                                                         "params": [],
@@ -1243,86 +1485,235 @@
                                             "children": [
                                                 {
                                                     "action": {
-                                                        "name": "HALT__",
-                                                        "seq": []
+                                                        "name": "Z0",
+                                                        "seq": [
+                                                            {
+                                                                "c_target": -1,
+                                                                "controls": [],
+                                                                "gate_name": 3,
+                                                                "instruction_type": 2,
+                                                                "matrix": [],
+                                                                "params": [],
+                                                                "params_": [],
+                                                                "target": 0
+                                                            }
+                                                        ]
                                                     },
-                                                    "children": [],
+                                                    "children": [
+                                                        {
+                                                            "action": {
+                                                                "name": "X0",
+                                                                "seq": [
+                                                                    {
+                                                                        "c_target": -1,
+                                                                        "controls": [],
+                                                                        "gate_name": 1,
+                                                                        "instruction_type": 2,
+                                                                        "matrix": [],
+                                                                        "params": [],
+                                                                        "params_": [],
+                                                                        "target": 0
+                                                                    }
+                                                                ]
+                                                            },
+                                                            "children": [
+                                                                {
+                                                                    "action": {
+                                                                        "name": "HALT__",
+                                                                        "seq": []
+                                                                    },
+                                                                    "children": [],
+                                                                    "children_probs": [],
+                                                                    "classical_state": "3",
+                                                                    "depth": 0,
+                                                                    "precision": -1
+                                                                }
+                                                            ],
+                                                            "children_probs": [],
+                                                            "classical_state": "3",
+                                                            "depth": 1,
+                                                            "precision": -1
+                                                        }
+                                                    ],
                                                     "children_probs": [],
                                                     "classical_state": "3",
-                                                    "depth": -1,
-                                                    "precision": 0
+                                                    "depth": 2,
+                                                    "precision": -1
                                                 }
                                             ],
                                             "children_probs": [],
                                             "classical_state": "3",
-                                            "depth": 1,
-                                            "precision": 64
+                                            "depth": 3,
+                                            "precision": -1
                                         }
                                     ],
                                     "children_probs": [],
                                     "classical_state": "1",
-                                    "depth": 2,
-                                    "precision": 64
+                                    "depth": 4,
+                                    "precision": -1
+                                }
+                            ],
+                            "children_probs": [],
+                            "classical_state": "0",
+                            "depth": 5,
+                            "precision": -1
+                        },
+                        {
+                            "action": {
+                                "name": "Z0",
+                                "seq": [
+                                    {
+                                        "c_target": -1,
+                                        "controls": [],
+                                        "gate_name": 3,
+                                        "instruction_type": 2,
+                                        "matrix": [],
+                                        "params": [],
+                                        "params_": [],
+                                        "target": 0
+                                    }
+                                ]
+                            },
+                            "children": [
+                                {
+                                    "action": {
+                                        "name": "Z0",
+                                        "seq": [
+                                            {
+                                                "c_target": -1,
+                                                "controls": [],
+                                                "gate_name": 3,
+                                                "instruction_type": 2,
+                                                "matrix": [],
+                                                "params": [],
+                                                "params_": [],
+                                                "target": 0
+                                            }
+                                        ]
+                                    },
+                                    "children": [
+                                        {
+                                            "action": {
+                                                "name": "Z0",
+                                                "seq": [
+                                                    {
+                                                        "c_target": -1,
+                                                        "controls": [],
+                                                        "gate_name": 3,
+                                                        "instruction_type": 2,
+                                                        "matrix": [],
+                                                        "params": [],
+                                                        "params_": [],
+                                                        "target": 0
+                                                    }
+                                                ]
+                                            },
+                                            "children": [
+                                                {
+                                                    "action": {
+                                                        "name": "X0",
+                                                        "seq": [
+                                                            {
+                                                                "c_target": -1,
+                                                                "controls": [],
+                                                                "gate_name": 1,
+                                                                "instruction_type": 2,
+                                                                "matrix": [],
+                                                                "params": [],
+                                                                "params_": [],
+                                                                "target": 0
+                                                            }
+                                                        ]
+                                                    },
+                                                    "children": [
+                                                        {
+                                                            "action": {
+                                                                "name": "HALT__",
+                                                                "seq": []
+                                                            },
+                                                            "children": [],
+                                                            "children_probs": [],
+                                                            "classical_state": "3",
+                                                            "depth": 1,
+                                                            "precision": -1
+                                                        }
+                                                    ],
+                                                    "children_probs": [],
+                                                    "classical_state": "3",
+                                                    "depth": 2,
+                                                    "precision": -1
+                                                }
+                                            ],
+                                            "children_probs": [],
+                                            "classical_state": "3",
+                                            "depth": 3,
+                                            "precision": -1
+                                        }
+                                    ],
+                                    "children_probs": [],
+                                    "classical_state": "3",
+                                    "depth": 4,
+                                    "precision": -1
                                 }
                             ],
                             "children_probs": [],
                             "classical_state": "1",
-                            "depth": 4,
-                            "precision": 64
+                            "depth": 5,
+                            "precision": -1
                         }
                     ],
                     "children_probs": [],
                     "classical_state": "0",
-                    "depth": 5,
-                    "precision": 64
+                    "depth": 6,
+                    "precision": -1
                 },
                 {
                     "action": {
-                        "name": "P1",
+                        "name": "Z0",
                         "seq": [
                             {
-                                "c_target": 0,
+                                "c_target": -1,
                                 "controls": [],
-                                "gate_name": 18,
-                                "instruction_type": 0,
+                                "gate_name": 3,
+                                "instruction_type": 2,
                                 "matrix": [],
                                 "params": [],
                                 "params_": [],
-                                "target": 1
+                                "target": 0
                             }
                         ]
                     },
                     "children": [
                         {
                             "action": {
-                                "name": "P1",
+                                "name": "Z0",
                                 "seq": [
                                     {
-                                        "c_target": 0,
+                                        "c_target": -1,
                                         "controls": [],
-                                        "gate_name": 18,
-                                        "instruction_type": 0,
+                                        "gate_name": 3,
+                                        "instruction_type": 2,
                                         "matrix": [],
                                         "params": [],
                                         "params_": [],
-                                        "target": 1
+                                        "target": 0
                                     }
                                 ]
                             },
                             "children": [
                                 {
                                     "action": {
-                                        "name": "P1",
+                                        "name": "Z0",
                                         "seq": [
                                             {
-                                                "c_target": 0,
+                                                "c_target": -1,
                                                 "controls": [],
-                                                "gate_name": 18,
-                                                "instruction_type": 0,
+                                                "gate_name": 3,
+                                                "instruction_type": 2,
                                                 "matrix": [],
                                                 "params": [],
                                                 "params_": [],
-                                                "target": 1
+                                                "target": 0
                                             }
                                         ]
                                     },
@@ -1346,46 +1737,12 @@
                                             "children": [
                                                 {
                                                     "action": {
-                                                        "name": "HALT__",
-                                                        "seq": []
-                                                    },
-                                                    "children": [],
-                                                    "children_probs": [],
-                                                    "classical_state": "2",
-                                                    "depth": -1,
-                                                    "precision": 0
-                                                }
-                                            ],
-                                            "children_probs": [],
-                                            "classical_state": "0",
-                                            "depth": 1,
-                                            "precision": 64
-                                        },
-                                        {
-                                            "action": {
-                                                "name": "Z0",
-                                                "seq": [
-                                                    {
-                                                        "c_target": -1,
-                                                        "controls": [],
-                                                        "gate_name": 3,
-                                                        "instruction_type": 2,
-                                                        "matrix": [],
-                                                        "params": [],
-                                                        "params_": [],
-                                                        "target": 0
-                                                    }
-                                                ]
-                                            },
-                                            "children": [
-                                                {
-                                                    "action": {
-                                                        "name": "X0",
+                                                        "name": "Z0",
                                                         "seq": [
                                                             {
                                                                 "c_target": -1,
                                                                 "controls": [],
-                                                                "gate_name": 1,
+                                                                "gate_name": 3,
                                                                 "instruction_type": 2,
                                                                 "matrix": [],
                                                                 "params": [],
@@ -1397,248 +1754,86 @@
                                                     "children": [
                                                         {
                                                             "action": {
-                                                                "name": "HALT__",
-                                                                "seq": []
+                                                                "name": "X0",
+                                                                "seq": [
+                                                                    {
+                                                                        "c_target": -1,
+                                                                        "controls": [],
+                                                                        "gate_name": 1,
+                                                                        "instruction_type": 2,
+                                                                        "matrix": [],
+                                                                        "params": [],
+                                                                        "params_": [],
+                                                                        "target": 0
+                                                                    }
+                                                                ]
                                                             },
-                                                            "children": [],
+                                                            "children": [
+                                                                {
+                                                                    "action": {
+                                                                        "name": "HALT__",
+                                                                        "seq": []
+                                                                    },
+                                                                    "children": [],
+                                                                    "children_probs": [],
+                                                                    "classical_state": "3",
+                                                                    "depth": 0,
+                                                                    "precision": -1
+                                                                }
+                                                            ],
                                                             "children_probs": [],
                                                             "classical_state": "3",
-                                                            "depth": -1,
-                                                            "precision": 0
+                                                            "depth": 1,
+                                                            "precision": -1
                                                         }
                                                     ],
                                                     "children_probs": [],
                                                     "classical_state": "3",
-                                                    "depth": 1,
-                                                    "precision": 64
-                                                }
-                                            ],
-                                            "children_probs": [],
-                                            "classical_state": "1",
-                                            "depth": 2,
-                                            "precision": 64
-                                        }
-                                    ],
-                                    "children_probs": [],
-                                    "classical_state": "0",
-                                    "depth": 3,
-                                    "precision": 64
-                                },
-                                {
-                                    "action": {
-                                        "name": "Z0",
-                                        "seq": [
-                                            {
-                                                "c_target": -1,
-                                                "controls": [],
-                                                "gate_name": 3,
-                                                "instruction_type": 2,
-                                                "matrix": [],
-                                                "params": [],
-                                                "params_": [],
-                                                "target": 0
-                                            }
-                                        ]
-                                    },
-                                    "children": [
-                                        {
-                                            "action": {
-                                                "name": "X0",
-                                                "seq": [
-                                                    {
-                                                        "c_target": -1,
-                                                        "controls": [],
-                                                        "gate_name": 1,
-                                                        "instruction_type": 2,
-                                                        "matrix": [],
-                                                        "params": [],
-                                                        "params_": [],
-                                                        "target": 0
-                                                    }
-                                                ]
-                                            },
-                                            "children": [
-                                                {
-                                                    "action": {
-                                                        "name": "HALT__",
-                                                        "seq": []
-                                                    },
-                                                    "children": [],
-                                                    "children_probs": [],
-                                                    "classical_state": "3",
-                                                    "depth": -1,
-                                                    "precision": 0
+                                                    "depth": 2,
+                                                    "precision": -1
                                                 }
                                             ],
                                             "children_probs": [],
                                             "classical_state": "3",
-                                            "depth": 1,
-                                            "precision": 64
+                                            "depth": 3,
+                                            "precision": -1
                                         }
                                     ],
                                     "children_probs": [],
-                                    "classical_state": "1",
-                                    "depth": 2,
-                                    "precision": 64
+                                    "classical_state": "3",
+                                    "depth": 4,
+                                    "precision": -1
                                 }
                             ],
                             "children_probs": [],
-                            "classical_state": "0",
-                            "depth": 4,
-                            "precision": 64
-                        },
-                        {
-                            "action": {
-                                "name": "P1",
-                                "seq": [
-                                    {
-                                        "c_target": 0,
-                                        "controls": [],
-                                        "gate_name": 18,
-                                        "instruction_type": 0,
-                                        "matrix": [],
-                                        "params": [],
-                                        "params_": [],
-                                        "target": 1
-                                    }
-                                ]
-                            },
-                            "children": [
-                                {
-                                    "action": {
-                                        "name": "Z0",
-                                        "seq": [
-                                            {
-                                                "c_target": -1,
-                                                "controls": [],
-                                                "gate_name": 3,
-                                                "instruction_type": 2,
-                                                "matrix": [],
-                                                "params": [],
-                                                "params_": [],
-                                                "target": 0
-                                            }
-                                        ]
-                                    },
-                                    "children": [
-                                        {
-                                            "action": {
-                                                "name": "X0",
-                                                "seq": [
-                                                    {
-                                                        "c_target": -1,
-                                                        "controls": [],
-                                                        "gate_name": 1,
-                                                        "instruction_type": 2,
-                                                        "matrix": [],
-                                                        "params": [],
-                                                        "params_": [],
-                                                        "target": 0
-                                                    }
-                                                ]
-                                            },
-                                            "children": [
-                                                {
-                                                    "action": {
-                                                        "name": "HALT__",
-                                                        "seq": []
-                                                    },
-                                                    "children": [],
-                                                    "children_probs": [],
-                                                    "classical_state": "2",
-                                                    "depth": -1,
-                                                    "precision": 0
-                                                }
-                                            ],
-                                            "children_probs": [],
-                                            "classical_state": "2",
-                                            "depth": 1,
-                                            "precision": 64
-                                        }
-                                    ],
-                                    "children_probs": [],
-                                    "classical_state": "0",
-                                    "depth": 2,
-                                    "precision": 64
-                                },
-                                {
-                                    "action": {
-                                        "name": "Z0",
-                                        "seq": [
-                                            {
-                                                "c_target": -1,
-                                                "controls": [],
-                                                "gate_name": 3,
-                                                "instruction_type": 2,
-                                                "matrix": [],
-                                                "params": [],
-                                                "params_": [],
-                                                "target": 0
-                                            }
-                                        ]
-                                    },
-                                    "children": [
-                                        {
-                                            "action": {
-                                                "name": "X0",
-                                                "seq": [
-                                                    {
-                                                        "c_target": -1,
-                                                        "controls": [],
-                                                        "gate_name": 1,
-                                                        "instruction_type": 2,
-                                                        "matrix": [],
-                                                        "params": [],
-                                                        "params_": [],
-                                                        "target": 0
-                                                    }
-                                                ]
-                                            },
-                                            "children": [
-                                                {
-                                                    "action": {
-                                                        "name": "HALT__",
-                                                        "seq": []
-                                                    },
-                                                    "children": [],
-                                                    "children_probs": [],
-                                                    "classical_state": "3",
-                                                    "depth": -1,
-                                                    "precision": 0
-                                                }
-                                            ],
-                                            "children_probs": [],
-                                            "classical_state": "3",
-                                            "depth": 1,
-                                            "precision": 64
-                                        }
-                                    ],
-                                    "children_probs": [],
-                                    "classical_state": "1",
-                                    "depth": 2,
-                                    "precision": 64
-                                }
-                            ],
-                            "children_probs": [],
-                            "classical_state": "1",
-                            "depth": 3,
-                            "precision": 64
+                            "classical_state": "3",
+                            "depth": 5,
+                            "precision": -1
                         }
                     ],
                     "children_probs": [],
                     "classical_state": "1",
-                    "depth": 5,
-                    "precision": 64
+                    "depth": 6,
+                    "precision": -1
                 }
             ],
             "children_probs": [],
-            "classical_state": "1",
-            "depth": 6,
-            "precision": 64
+            "classical_state": "0",
+            "depth": 7,
+            "precision": -1
         }
     ],
-    "children_probs": [],
-    "classical_state": "0",
-    "depth": 7,
-    "precision": 64
+    "children_probs": [
+        [
+            1,
+            0.047469611904967304
+        ],
+        [
+            0,
+            0.9525303880950328
+        ]
+    ],
+    "classical_state": "-1",
+    "depth": -1,
+    "precision": 5
 }

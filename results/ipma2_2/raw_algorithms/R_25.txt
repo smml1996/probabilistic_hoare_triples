@@ -1,18 +1,7 @@
 {
     "action": {
-        "name": "X0",
-        "seq": [
-            {
-                "c_target": -1,
-                "controls": [],
-                "gate_name": 1,
-                "instruction_type": 2,
-                "matrix": [],
-                "params": [],
-                "params_": [],
-                "target": 0
-            }
-        ]
+        "name": "RANDOM_BRANCH",
+        "seq": []
     },
     "children": [
         {
@@ -119,10 +108,53 @@
             "classical_state": "0",
             "depth": 3,
             "precision": -1
+        },
+        {
+            "action": {
+                "name": "X0",
+                "seq": [
+                    {
+                        "c_target": -1,
+                        "controls": [],
+                        "gate_name": 1,
+                        "instruction_type": 2,
+                        "matrix": [],
+                        "params": [],
+                        "params_": [],
+                        "target": 0
+                    }
+                ]
+            },
+            "children": [
+                {
+                    "action": {
+                        "name": "HALT__",
+                        "seq": []
+                    },
+                    "children": [],
+                    "children_probs": [],
+                    "classical_state": "0",
+                    "depth": 2,
+                    "precision": -1
+                }
+            ],
+            "children_probs": [],
+            "classical_state": "0",
+            "depth": 3,
+            "precision": -1
         }
     ],
-    "children_probs": [],
-    "classical_state": "0",
-    "depth": 4,
-    "precision": -1
+    "children_probs": [
+        [
+            1,
+            0.0017461367357112132
+        ],
+        [
+            0,
+            0.9982538632642889
+        ]
+    ],
+    "classical_state": "-1",
+    "depth": -1,
+    "precision": 5
 }

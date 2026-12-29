@@ -8,7 +8,7 @@ protected:
         this->set_hidden_index = true;
     }
     void set_global_equality() override {
-        QuantumState::use_global_eq = false;
+        QuantumState::use_global_eq = true;
     }
 public:
     void set_min_max_horizon(const MethodType &method) override {

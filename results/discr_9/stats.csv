@@ -1,0 +1,7 @@
+hardware,embedding_index,horizon,pomdp_build_time,probability,method,method_time,algorithm_index,tot_strats
+perfect_hardware,0,1,0.002450,0.666670,convex,0.009810,0,2
+perfect_hardware,0,2,0.002450,0.666670,convex,0.022570,1,2
+perfect_hardware,0,3,0.002450,0.750000,convex,0.057830,2,2
+perfect_hardware,0,4,0.002450,0.750000,convex,0.136260,3,2
+perfect_hardware,0,5,0.002450,0.750000,convex,0.318650,4,3
+perfect_hardware,0,6,0.002450,0.750000,convex,0.767930,5,4

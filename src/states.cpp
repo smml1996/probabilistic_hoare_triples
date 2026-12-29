@@ -259,7 +259,7 @@ bool QuantumState::operator==(const QuantumState& other) const {
 shared_ptr<QuantumState> QuantumState::apply_projector(shared_ptr<QuantumState> &other, const int &target) {
     shared_ptr<QuantumState> result = make_shared<QuantumState>(this->qubits_used, this->precision);;
 
-    for (auto it : this->sparse_vector) {
+    for (const auto& it : this->sparse_vector) {
         complex<double> accumulated_amplitude(0, 0);
         for (auto it2 : this->sparse_vector) {
             auto proj_conj_amplitude = conj(it2.second);
@@ -529,7 +529,7 @@ string int_to_bin(cpp_int n, int zero_padding=-1) {
     string result;
     while (n > 0) {
         if ((n % 2) == 1) result += '1';
-        else 
+        else
             result += '0';
         n = n >> 1;
     }
@@ -551,13 +551,13 @@ string remove_unused(const string &bin_string, const vector<int> &used_qubits, i
             assert (c == '0');
         } else {
             answer += c;
-        }   
+        }
     }
-    
+
     if (padding > -1) {
         while (answer.size() < padding) answer += '0';
     }
-    
+
     return answer;
 }
 
@@ -565,10 +565,10 @@ string remove_char_at_indices(const string &s, const vector<int> &remove_indices
     string answer;
     for (int index = 0; index < s.size(); index++) {
         char c = s.at(index);
-        if (std::find(remove_indices.begin(), remove_indices.end(), index) == remove_indices.end()) 
+        if (std::find(remove_indices.begin(), remove_indices.end(), index) == remove_indices.end())
             answer += c;
     }
-        
+
     return answer;
 }
 
@@ -581,7 +581,7 @@ int bin_to_int(const string &bin) {
             result += pow(2, power);
         }
     }
-        
+
     return result;
 }
 

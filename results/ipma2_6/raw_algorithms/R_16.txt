@@ -1,43 +1,32 @@
 {
     "action": {
-        "name": "CX",
-        "seq": [
-            {
-                "c_target": -1,
-                "controls": [
-                    0
-                ],
-                "gate_name": 22,
-                "instruction_type": 3,
-                "matrix": [],
-                "params": [],
-                "params_": [],
-                "target": 2
-            },
-            {
-                "c_target": -1,
-                "controls": [
-                    1
-                ],
-                "gate_name": 22,
-                "instruction_type": 3,
-                "matrix": [],
-                "params": [],
-                "params_": [],
-                "target": 2
-            }
-        ]
+        "name": "RANDOM_BRANCH",
+        "seq": []
     },
     "children": [
         {
             "action": {
-                "name": "P2",
+                "name": "CX",
                 "seq": [
                     {
-                        "c_target": 2,
-                        "controls": [],
-                        "gate_name": 18,
-                        "instruction_type": 0,
+                        "c_target": -1,
+                        "controls": [
+                            0
+                        ],
+                        "gate_name": 22,
+                        "instruction_type": 3,
+                        "matrix": [],
+                        "params": [],
+                        "params_": [],
+                        "target": 2
+                    },
+                    {
+                        "c_target": -1,
+                        "controls": [
+                            1
+                        ],
+                        "gate_name": 22,
+                        "instruction_type": 3,
                         "matrix": [],
                         "params": [],
                         "params_": [],
@@ -65,81 +54,10 @@
                     "children": [
                         {
                             "action": {
-                                "name": "P2",
-                                "seq": [
-                                    {
-                                        "c_target": 2,
-                                        "controls": [],
-                                        "gate_name": 18,
-                                        "instruction_type": 0,
-                                        "matrix": [],
-                                        "params": [],
-                                        "params_": [],
-                                        "target": 2
-                                    }
-                                ]
+                                "name": "HALT__",
+                                "seq": []
                             },
-                            "children": [
-                                {
-                                    "action": {
-                                        "name": "HALT__",
-                                        "seq": []
-                                    },
-                                    "children": [],
-                                    "children_probs": [],
-                                    "classical_state": "0",
-                                    "depth": 1,
-                                    "precision": -1
-                                },
-                                {
-                                    "action": {
-                                        "name": "CX",
-                                        "seq": [
-                                            {
-                                                "c_target": -1,
-                                                "controls": [
-                                                    0
-                                                ],
-                                                "gate_name": 22,
-                                                "instruction_type": 3,
-                                                "matrix": [],
-                                                "params": [],
-                                                "params_": [],
-                                                "target": 2
-                                            },
-                                            {
-                                                "c_target": -1,
-                                                "controls": [
-                                                    1
-                                                ],
-                                                "gate_name": 22,
-                                                "instruction_type": 3,
-                                                "matrix": [],
-                                                "params": [],
-                                                "params_": [],
-                                                "target": 2
-                                            }
-                                        ]
-                                    },
-                                    "children": [
-                                        {
-                                            "action": {
-                                                "name": "HALT__",
-                                                "seq": []
-                                            },
-                                            "children": [],
-                                            "children_probs": [],
-                                            "classical_state": "4",
-                                            "depth": 0,
-                                            "precision": -1
-                                        }
-                                    ],
-                                    "children_probs": [],
-                                    "classical_state": "4",
-                                    "depth": 1,
-                                    "precision": -1
-                                }
-                            ],
+                            "children": [],
                             "children_probs": [],
                             "classical_state": "0",
                             "depth": 2,
@@ -164,47 +82,10 @@
                             "children": [
                                 {
                                     "action": {
-                                        "name": "CX",
-                                        "seq": [
-                                            {
-                                                "c_target": -1,
-                                                "controls": [
-                                                    0
-                                                ],
-                                                "gate_name": 22,
-                                                "instruction_type": 3,
-                                                "matrix": [],
-                                                "params": [],
-                                                "params_": [],
-                                                "target": 2
-                                            },
-                                            {
-                                                "c_target": -1,
-                                                "controls": [
-                                                    1
-                                                ],
-                                                "gate_name": 22,
-                                                "instruction_type": 3,
-                                                "matrix": [],
-                                                "params": [],
-                                                "params_": [],
-                                                "target": 2
-                                            }
-                                        ]
+                                        "name": "HALT__",
+                                        "seq": []
                                     },
-                                    "children": [
-                                        {
-                                            "action": {
-                                                "name": "HALT__",
-                                                "seq": []
-                                            },
-                                            "children": [],
-                                            "children_probs": [],
-                                            "classical_state": "0",
-                                            "depth": 0,
-                                            "precision": -1
-                                        }
-                                    ],
+                                    "children": [],
                                     "children_probs": [],
                                     "classical_state": "0",
                                     "depth": 1,
@@ -255,7 +136,44 @@
                     "classical_state": "0",
                     "depth": 3,
                     "precision": -1
-                },
+                }
+            ],
+            "children_probs": [],
+            "classical_state": "0",
+            "depth": 4,
+            "precision": -1
+        },
+        {
+            "action": {
+                "name": "CX",
+                "seq": [
+                    {
+                        "c_target": -1,
+                        "controls": [
+                            0
+                        ],
+                        "gate_name": 22,
+                        "instruction_type": 3,
+                        "matrix": [],
+                        "params": [],
+                        "params_": [],
+                        "target": 2
+                    },
+                    {
+                        "c_target": -1,
+                        "controls": [
+                            1
+                        ],
+                        "gate_name": 22,
+                        "instruction_type": 3,
+                        "matrix": [],
+                        "params": [],
+                        "params_": [],
+                        "target": 2
+                    }
+                ]
+            },
+            "children": [
                 {
                     "action": {
                         "name": "P2",
@@ -292,47 +210,10 @@
                             "children": [
                                 {
                                     "action": {
-                                        "name": "CX",
-                                        "seq": [
-                                            {
-                                                "c_target": -1,
-                                                "controls": [
-                                                    0
-                                                ],
-                                                "gate_name": 22,
-                                                "instruction_type": 3,
-                                                "matrix": [],
-                                                "params": [],
-                                                "params_": [],
-                                                "target": 2
-                                            },
-                                            {
-                                                "c_target": -1,
-                                                "controls": [
-                                                    1
-                                                ],
-                                                "gate_name": 22,
-                                                "instruction_type": 3,
-                                                "matrix": [],
-                                                "params": [],
-                                                "params_": [],
-                                                "target": 2
-                                            }
-                                        ]
+                                        "name": "HALT__",
+                                        "seq": []
                                     },
-                                    "children": [
-                                        {
-                                            "action": {
-                                                "name": "HALT__",
-                                                "seq": []
-                                            },
-                                            "children": [],
-                                            "children_probs": [],
-                                            "classical_state": "0",
-                                            "depth": 0,
-                                            "precision": -1
-                                        }
-                                    ],
+                                    "children": [],
                                     "children_probs": [],
                                     "classical_state": "0",
                                     "depth": 1,
@@ -414,7 +295,7 @@
                         }
                     ],
                     "children_probs": [],
-                    "classical_state": "4",
+                    "classical_state": "0",
                     "depth": 3,
                     "precision": -1
                 }
@@ -425,8 +306,17 @@
             "precision": -1
         }
     ],
-    "children_probs": [],
-    "classical_state": "0",
-    "depth": 5,
-    "precision": -1
+    "children_probs": [
+        [
+            1,
+            0.5026197966743465
+        ],
+        [
+            0,
+            0.49738020332565347
+        ]
+    ],
+    "classical_state": "-1",
+    "depth": -1,
+    "precision": 5
 }

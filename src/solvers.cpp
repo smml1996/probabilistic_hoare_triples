@@ -38,7 +38,7 @@ pair<shared_ptr<Algorithm>, MyFloat> SingleDistributionSolver::get_bellman_value
     vector< pair< shared_ptr<Algorithm>, MyFloat > > bellman_values;
 
     bellman_values.emplace_back(halt_algorithm, curr_belief_val);
-    
+
     for (auto & it : pomdp.actions) {
         const auto& action = it;
 
@@ -62,7 +62,7 @@ pair<shared_ptr<Algorithm>, MyFloat> SingleDistributionSolver::get_bellman_value
                 }
             }
         }
-        
+
         if (!obs_to_next_beliefs.empty()) {
             auto new_alg_node = new Algorithm(action, current_classical_state, this->precision);
             MyFloat bellman_val("0", this->precision);
