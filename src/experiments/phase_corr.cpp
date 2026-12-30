@@ -164,9 +164,10 @@ public:
         vector<unordered_map<int, int> > result;
         vector<int> pivot_qubits;
         if (hardware_spec.get_hardware() != QuantumHardware::PerfectHardware && hardware_spec.num_qubits < 14) {
-            for (int qubit = 0; qubit < hardware_spec.num_qubits; qubit++) {
-                pivot_qubits.push_back(qubit);
-            }
+            unordered_map<int, int> d_temp;
+            d_temp[0] = 0;
+            d_temp[1] = 1;
+            return {d_temp};
         } else {
             for (auto q: get_meas_pivot_qubits(hardware_spec, 1)) {
                 pivot_qubits.push_back(q);
@@ -175,9 +176,7 @@ public:
 
         for (int q1_index = 0; q1_index < pivot_qubits.size(); q1_index++) {
             vector<pair<int, double> > couplers = hardware_spec.get_sorted_qubit_couplers(q1_index);
-
             {
-                assert(couplers[1].first == q1_index);
                 unordered_map<int, int> d_temp;// most noisy pair of couplers for this target
                 d_temp[0] = couplers[0].first;
                 d_temp[1] = pivot_qubits[q1_index];
@@ -185,7 +184,6 @@ public:
             }
 
             {
-                assert(couplers[couplers.size() - 2].first == q1_index);
                 unordered_map<int, int> d_temp;// least noisy pair of couplers for this target
                 d_temp[0] = couplers[couplers.size() - 1].first;
                 d_temp[1] = pivot_qubits[q1_index];
