@@ -62,10 +62,10 @@ int main(int argc, char* argv[]) {
     if (experiment == "setup") {
         vector<shared_ptr<Experiment>> all_experiments{
             static_pointer_cast<Experiment>(make_shared<IPMA2>(IPMA2("ipma2", hw_list))),
-            // static_pointer_cast<Experiment>(make_shared<CXH>(CXH("cxh", hw_list))),
+            static_pointer_cast<Experiment>(make_shared<BellStateReach>(BellStateReach("lbell", hw_list))),
             static_pointer_cast<Experiment>(make_shared<ResetProblem>(ResetProblem("reset", hw_list))),
-            // static_pointer_cast<Experiment>(make_shared<GHZStatePrep>(GHZStatePrep("ghz", hw_list))),
             static_pointer_cast<Experiment>(make_shared<PhaseReach>(PhaseReach("lphase", hw_list))),
+            static_pointer_cast<Experiment>(make_shared<PhaseCorrect>(PhaseCorrect("cphase", hw_list))),
             static_pointer_cast<Experiment>(make_shared<ZPDiscr>(ZPDiscr("discr", hw_list)))
         };
         for (auto e : all_experiments) {
