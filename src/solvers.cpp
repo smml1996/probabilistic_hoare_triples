@@ -295,7 +295,7 @@ bool ConvexSolver::update_pareto_front(const shared_ptr<Strategy> &strategy, con
                     for (auto& e : new_strategies) {
                         // update set of strategies
                         auto strategy = e.second;
-                        auto current_score = e.first;
+                        auto current_score  = e.first;
                         this->update_pareto_front(strategy, current_score, result);
                     }
                 }

@@ -251,7 +251,7 @@ public:
         shared_ptr<Algorithm> first_cx = make_shared<Algorithm>(action_mappings["CX02"], 0, 10, 1);
         shared_ptr<Algorithm> second_cx = make_shared<Algorithm>(action_mappings["CX12"], 0, 10, 1);
         shared_ptr<Algorithm> on1 = make_shared<Algorithm>(action_mappings["X0"], 0, 10, 1);
-        shared_ptr<Algorithm> on0 = make_shared<Algorithm>(make_shared<POMDPAction>(HALT_ACTION), 0, 10, 1);
+        shared_ptr<Algorithm> on0 = make_shared<Algorithm>(make_shared<POMDPAction>(HALT_ACTION), 0, this->precision, 1);
         first_cx->children.push_back(second_cx);
         second_cx->children.push_back(
             this->build_meas_sequence(horizon - 3, 2, action_mappings["P2"], make_shared<ClassicalState>(), on0, on1));

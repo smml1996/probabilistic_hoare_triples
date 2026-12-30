@@ -16,9 +16,9 @@
 
 using namespace std;
 
-class BellStateReach : public IPMA {
+class BellStateReach : public IPMA2 {
 public:
-    BellStateReach(const string &name, const set<QuantumHardware> &hw_list) : IPMA(name, hw_list) {
+    BellStateReach(const string &name, const set<QuantumHardware> &hw_list) : IPMA2(name, hw_list) {
         this->method_types.insert(MethodType::Convex);
     }
 
@@ -216,9 +216,9 @@ public:
             action_mappings[action->name] = action;
         }
 
-        auto on0_algorithm = make_shared<Algorithm>(action_mappings["H0"], 0, 10, 1);
-        on0_algorithm->children.push_back(make_shared<Algorithm>(action_mappings["CX01"], 0, 10, 1));
-        auto on1_algorithm = make_shared<Algorithm>(action_mappings["CX01"], 1, 10, 1);
+        auto on0_algorithm = make_shared<Algorithm>(action_mappings["H0"], 0, this->precision, 1);
+        on0_algorithm->children.push_back(make_shared<Algorithm>(action_mappings["CX01"], 0, this->precision, 1));
+        auto on1_algorithm = make_shared<Algorithm>(action_mappings["CX01"], 1, this->precision, 1);
         auto meas_action = action_mappings["MEASData"];
         if (horizon <= 2) {
             assert(horizon > 0);

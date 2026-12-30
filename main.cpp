@@ -14,6 +14,7 @@
 #include "src/experiments/bellstate_reach.cpp"
 #include "src/experiments/discrimination.cpp"
 #include "src/experiments/phase_reach.cpp"
+#include "src/experiments/phase_corr.cpp"
 
 
 using namespace std;
@@ -87,11 +88,14 @@ int main(int argc, char* argv[]) {
     } else if (experiment == "ghz") {
         GHZStatePrep ghz_problem = GHZStatePrep(custom_name, hw_list);
         ghz_problem.run();
-    // } else if (experiment == "lbell") {
-    //     auto lbell_problem = BellStateReach(custom_name, hw_list);
-    //     lbell_problem.run();
+    } else if (experiment == "lbell") {
+        auto lbell_problem = BellStateReach(custom_name, hw_list);
+        lbell_problem.run();
     } else if (experiment == "lphase") {
         auto lphase_problem = PhaseReach(custom_name, hw_list);
+        lphase_problem.run();
+    } else if (experiment == "cphase") {
+        auto lphase_problem = PhaseCorrect(custom_name, hw_list);
         lphase_problem.run();
     } else if (experiment == "slphase") {
         auto slphase_problem = SimpleLPhase(custom_name, hw_list);
