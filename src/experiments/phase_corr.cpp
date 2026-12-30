@@ -38,7 +38,7 @@ protected:
     }
 
     void set_uses_cnot() override {
-        this->uses_cnot = false;
+        this->uses_cnot = true;
     }
     void set_min_max_horizon(const MethodType &method) override {
         this->min_horizon = 2;
