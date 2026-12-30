@@ -176,19 +176,23 @@ public:
 
         for (int q1_index = 0; q1_index < pivot_qubits.size(); q1_index++) {
             vector<pair<int, double> > couplers = hardware_spec.get_sorted_qubit_couplers(q1_index);
-            {
-                unordered_map<int, int> d_temp;// most noisy pair of couplers for this target
-                d_temp[0] = couplers[0].first;
-                d_temp[1] = pivot_qubits[q1_index];
-                result.push_back(d_temp);
+            if (couplers.size() > 0) {
+                {
+                    unordered_map<int, int> d_temp;// most noisy pair of couplers for this target
+                    d_temp[0] = couplers[0].first;
+                    d_temp[1] = pivot_qubits[q1_index];
+                    result.push_back(d_temp);
+                }
+
+                if (couplers.size() > 1)
+                {
+                    unordered_map<int, int> d_temp;// least noisy pair of couplers for this target
+                    d_temp[0] = couplers[couplers.size() - 1].first;
+                    d_temp[1] = pivot_qubits[q1_index];
+                    result.push_back(d_temp);
+                }
             }
 
-            {
-                unordered_map<int, int> d_temp;// least noisy pair of couplers for this target
-                d_temp[0] = couplers[couplers.size() - 1].first;
-                d_temp[1] = pivot_qubits[q1_index];
-                result.push_back(d_temp);
-            }
         }
 
         return result;
